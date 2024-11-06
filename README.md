@@ -1,5 +1,4 @@
 # SAPP
-MUNICS SAPP subject
 ---
 
 Vulnerabilidades arregladas:
