@@ -11499,3 +11499,937 @@ jakarta.persistence.NoResultException: No result found for query [SELECT u FROM 
 2024-11-06T21:36:35.001+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:36:35.001016300
 2024-11-06T21:36:35.006+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:36:35.006209400
 2024-11-06T21:36:35.006+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:36:35.006209400
+2024-11-06T21:42:21.042+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/logout started at 2024-11-06T21:42:21.042103200
+2024-11-06T21:42:21.044+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/logout finished at 2024-11-06T21:42:21.044091800
+2024-11-06T21:42:21.044+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/logout finished at 2024-11-06T21:42:21.044091800
+2024-11-06T21:42:21.053+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ started at 2024-11-06T21:42:21.053079200
+2024-11-06T21:42:21.058+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.controller.HomeController        : Home categories: [Category{categoryId=1, name=Laptops, description=Lightweight, Everyday Computing and Desktop Replacement, icon=fa-laptop, highlighted=true}, Category{categoryId=2, name=Cameras, description=Standard Compact, Zoom Compact, Adventure Cameras, Advanced Compact and Super-Zoom, icon=fa-camera, highlighted=true}, Category{categoryId=3, name=Mobile Phones, description=Smart Phones, Camera Phones, Music Phones, 5G Phones and Basic Phones, icon=fa-mobile-alt, highlighted=true}, Category{categoryId=4, name=TV, description=LCD, LED and OLED, icon=fa-tv, highlighted=true}]
+2024-11-06T21:42:21.060+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ finished at 2024-11-06T21:42:21.060049900
+2024-11-06T21:42:21.092+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/ finished at 2024-11-06T21:42:21.092039100
+2024-11-06T21:42:21.141+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:42:21.141863
+2024-11-06T21:42:21.149+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:21.149841200
+2024-11-06T21:42:21.151+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:42:21.151846300
+2024-11-06T21:42:21.151+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:42:21.151846300
+2024-11-06T21:42:21.151+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:42:21.151846300
+2024-11-06T21:42:21.152+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:21.152833500
+2024-11-06T21:42:21.152+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:42:21.152833500
+2024-11-06T21:42:21.154+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:21.154827900
+2024-11-06T21:42:21.154+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:21.154827900
+2024-11-06T21:42:21.152+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:42:21.152833500
+2024-11-06T21:42:21.154+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:21.154827900
+2024-11-06T21:42:21.157+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:21.157820100
+2024-11-06T21:42:21.158+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:42:21.158817600
+2024-11-06T21:42:21.155+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:42:21.154827900
+2024-11-06T21:42:21.155+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:21.155842700
+2024-11-06T21:42:21.162+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:21.162806500
+2024-11-06T21:42:21.157+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:21.157820100
+2024-11-06T21:42:21.165+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:21.165801600
+2024-11-06T21:42:21.166+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:21.166795500
+2024-11-06T21:42:21.159+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:42:21.159815200
+2024-11-06T21:42:21.162+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:21.162806500
+2024-11-06T21:42:21.169+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:21.169958
+2024-11-06T21:42:21.166+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:42:21.166795500
+2024-11-06T21:42:21.166+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:42:21.166795500
+2024-11-06T21:42:21.167+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:21.167793500
+2024-11-06T21:42:21.170+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:21.170785200
+2024-11-06T21:42:21.175+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:42:21.175771500
+2024-11-06T21:42:21.172+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:42:21.172780
+2024-11-06T21:42:21.177+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:21.177766800
+2024-11-06T21:42:21.179+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:21.179831900
+2024-11-06T21:42:21.172+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:21.172780
+2024-11-06T21:42:21.175+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:21.175771500
+2024-11-06T21:42:21.178+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:21.178764200
+2024-11-06T21:42:21.180+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:21.180758800
+2024-11-06T21:42:21.182+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:42:21.182753400
+2024-11-06T21:42:21.183+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:21.183751200
+2024-11-06T21:42:21.183+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:21.183751200
+2024-11-06T21:42:21.185+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:21.185745200
+2024-11-06T21:42:21.185+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:42:21.185745200
+2024-11-06T21:42:21.186+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:21.186743200
+2024-11-06T21:42:21.186+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:21.186743200
+2024-11-06T21:42:21.187+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:42:21.187741300
+2024-11-06T21:42:21.188+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:21.188737600
+2024-11-06T21:42:21.189+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:21.189735600
+2024-11-06T21:42:21.189+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:21.189735600
+2024-11-06T21:42:21.191+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:21.191730900
+2024-11-06T21:42:21.191+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:21.191730900
+2024-11-06T21:42:21.192+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:21.192738200
+2024-11-06T21:42:21.571+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:42:21.571858400
+2024-11-06T21:42:21.575+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:21.575845700
+2024-11-06T21:42:21.576+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:21.576840100
+2024-11-06T21:42:21.591+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:42:21.591801300
+2024-11-06T21:42:21.602+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:21.602775400
+2024-11-06T21:42:21.603+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:21.603767400
+2024-11-06T21:42:21.624+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:42:21.624815200
+2024-11-06T21:42:21.628+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:21.628790800
+2024-11-06T21:42:21.629+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:21.629788700
+2024-11-06T21:42:22.395+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration started at 2024-11-06T21:42:22.395528900
+2024-11-06T21:42:22.396+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration finished at 2024-11-06T21:42:22.396527
+2024-11-06T21:42:22.417+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/registration finished at 2024-11-06T21:42:22.417473700
+2024-11-06T21:42:22.450+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:42:22.449420900
+2024-11-06T21:42:22.451+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:42:22.451378900
+2024-11-06T21:42:22.451+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:42:22.451378900
+2024-11-06T21:42:22.454+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:42:22.454371600
+2024-11-06T21:42:22.455+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:42:22.455368600
+2024-11-06T21:42:22.454+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:42:22.454371600
+2024-11-06T21:42:22.455+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:22.455368600
+2024-11-06T21:42:22.455+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:22.455368600
+2024-11-06T21:42:22.456+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:22.456366500
+2024-11-06T21:42:22.456+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:22.456366500
+2024-11-06T21:42:22.457+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:22.457363700
+2024-11-06T21:42:22.457+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:22.457363700
+2024-11-06T21:42:22.459+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:22.459404800
+2024-11-06T21:42:22.459+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:42:22.459404800
+2024-11-06T21:42:22.459+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:22.459404800
+2024-11-06T21:42:22.460+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:22.460358500
+2024-11-06T21:42:22.460+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:42:22.460358500
+2024-11-06T21:42:22.463+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:42:22.463348100
+2024-11-06T21:42:22.464+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:22.464345200
+2024-11-06T21:42:22.469+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:22.469331200
+2024-11-06T21:42:22.465+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:22.465354600
+2024-11-06T21:42:22.466+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:22.466353200
+2024-11-06T21:42:22.469+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:22.469331200
+2024-11-06T21:42:22.478+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:22.478307300
+2024-11-06T21:42:22.470+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:42:22.470328500
+2024-11-06T21:42:22.471+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:22.471332500
+2024-11-06T21:42:22.472+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:42:22.472325500
+2024-11-06T21:42:22.478+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:42:22.478307300
+2024-11-06T21:42:22.480+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:42:22.480302100
+2024-11-06T21:42:22.482+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:42:22.482297200
+2024-11-06T21:42:22.483+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:22.483293300
+2024-11-06T21:42:22.489+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:22.489347400
+2024-11-06T21:42:22.485+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:22.485100600
+2024-11-06T21:42:22.492+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:42:22.492365300
+2024-11-06T21:42:22.485+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:22.485288200
+2024-11-06T21:42:22.488+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:22.488279900
+2024-11-06T21:42:22.489+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:22.489347400
+2024-11-06T21:42:22.490+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:22.490508700
+2024-11-06T21:42:22.494+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:22.494264300
+2024-11-06T21:42:22.492+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:22.492365300
+2024-11-06T21:42:22.493+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:22.493267200
+2024-11-06T21:42:22.493+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:22.493267200
+2024-11-06T21:42:22.494+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:22.494264300
+2024-11-06T21:42:22.495+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:42:22.495262900
+2024-11-06T21:42:22.497+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:22.497257
+2024-11-06T21:42:22.503+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:22.503246800
+2024-11-06T21:42:22.505+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:22.505538
+2024-11-06T21:42:22.506+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:22.506232500
+2024-11-06T21:42:22.882+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:42:22.882344
+2024-11-06T21:42:22.909+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:22.909271800
+2024-11-06T21:42:22.914+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:22.914437600
+2024-11-06T21:42:22.928+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:42:22.928221200
+2024-11-06T21:42:22.940+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:22.940188200
+2024-11-06T21:42:22.941+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:22.941187700
+2024-11-06T21:42:22.970+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:42:22.970110200
+2024-11-06T21:42:22.973+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:22.973142700
+2024-11-06T21:42:22.974+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:22.974098700
+2024-11-06T21:42:22.992+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:42:22.992050500
+2024-11-06T21:42:22.995+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:42:22.995042200
+2024-11-06T21:42:23.002+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:42:23.002024
+2024-11-06T21:42:40.856+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration started at 2024-11-06T21:42:40.856760900
+2024-11-06T21:42:40.907+01:00 ERROR 12980 --- [http-nio-8888-exec-5] e.s.web.exceptions.ErrorHandlingUtils    : The diego@acme.com 'email' is already in use
+
+es.storeapp.business.exceptions.DuplicatedResourceException: The diego@acme.com 'email' is already in use
+	at es.storeapp.business.utils.ExceptionGenerationUtils.toDuplicatedResourceException(ExceptionGenerationUtils.java:30) ~[classes/:na]
+	at es.storeapp.business.services.UserService.create(UserService.java:129) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.services.UserService$$SpringCGLIB$$0.create(<generated>) ~[classes/:na]
+	at es.storeapp.web.controller.UserController.doRegister(UserController.java:177) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-06T21:42:40.956+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration finished at 2024-11-06T21:42:40.956337500
+2024-11-06T21:42:40.988+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/registration finished at 2024-11-06T21:42:40.988873900
+2024-11-06T21:42:41.031+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:42:41.031763400
+2024-11-06T21:42:41.031+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:42:41.031763400
+2024-11-06T21:42:41.031+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:42:41.031763400
+2024-11-06T21:42:41.031+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:42:41.031763400
+2024-11-06T21:42:41.032+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:42:41.032756300
+2024-11-06T21:42:41.032+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:42:41.032756300
+2024-11-06T21:42:41.036+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:41.036748300
+2024-11-06T21:42:41.036+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:41.036748300
+2024-11-06T21:42:41.037+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:41.036748300
+2024-11-06T21:42:41.039+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:42:41.039738900
+2024-11-06T21:42:41.037+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:42:41.037744500
+2024-11-06T21:42:41.038+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:41.038742100
+2024-11-06T21:42:41.038+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:42:41.038742100
+2024-11-06T21:42:41.051+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:42:41.051709200
+2024-11-06T21:42:41.041+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:41.041732800
+2024-11-06T21:42:41.053+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:42:41.053343500
+2024-11-06T21:42:41.054+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:42:41.054523200
+2024-11-06T21:42:41.040+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:41.040736200
+2024-11-06T21:42:41.060+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:42:41.060215400
+2024-11-06T21:42:41.047+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:42:41.047952
+2024-11-06T21:42:41.048+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:42:41.048713300
+2024-11-06T21:42:41.067+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:41.066199500
+2024-11-06T21:42:41.067+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:42:41.067415600
+2024-11-06T21:42:41.068+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:42:41.068192300
+2024-11-06T21:42:41.052+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:42:41.052341900
+2024-11-06T21:42:41.074+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:41.074239700
+2024-11-06T21:42:41.057+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:41.057227900
+2024-11-06T21:42:41.079+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:42:41.079163600
+2024-11-06T21:42:41.061+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:41.061227300
+2024-11-06T21:42:41.083+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:42:41.083151600
+2024-11-06T21:42:41.064+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:42:41.064202400
+2024-11-06T21:42:41.069+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:42:41.069302
+2024-11-06T21:42:41.086+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:42:41.086163900
+2024-11-06T21:42:41.088+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:41.088138300
+2024-11-06T21:42:41.079+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:42:41.079163600
+2024-11-06T21:42:41.092+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:42:41.092136300
+2024-11-06T21:42:41.084+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:42:41.084149500
+2024-11-06T21:42:41.089+01:00 DEBUG 12980 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:42:41.089136600
+2024-11-06T21:42:41.091+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:41.090133400
+2024-11-06T21:42:41.099+01:00 DEBUG 12980 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:42:41.099181400
+2024-11-06T21:42:41.099+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:41.099181400
+2024-11-06T21:42:41.100+01:00 DEBUG 12980 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:42:41.100253800
+2024-11-06T21:42:41.091+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:41.091130800
+2024-11-06T21:42:41.094+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:41.094157500
+2024-11-06T21:42:41.100+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:41.100253800
+2024-11-06T21:42:41.102+01:00 DEBUG 12980 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:42:41.102107300
+2024-11-06T21:42:41.102+01:00 DEBUG 12980 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:42:41.102107300
+2024-11-06T21:42:41.102+01:00 DEBUG 12980 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:42:41.102107300
+2024-11-06T21:42:41.362+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:42:41.362054900
+2024-11-06T21:42:41.365+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:41.365046400
+2024-11-06T21:42:41.365+01:00 DEBUG 12980 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:42:41.365046400
+2024-11-06T21:42:41.374+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:42:41.374035900
+2024-11-06T21:42:41.378+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:41.378014300
+2024-11-06T21:42:41.379+01:00 DEBUG 12980 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:42:41.379010900
+2024-11-06T21:42:41.393+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:42:41.393970800
+2024-11-06T21:42:41.395+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:41.395964500
+2024-11-06T21:42:41.396+01:00 DEBUG 12980 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:42:41.396961500
+2024-11-06T21:42:41.405+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:42:41.405943
+2024-11-06T21:42:41.409+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:42:41.409928200
+2024-11-06T21:42:41.409+01:00 DEBUG 12980 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:42:41.409928200
+2024-11-06T21:52:04.867+01:00  INFO 12980 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-11-06T21:52:05.481+01:00  WARN 12980 --- [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': java.sql.SQLException: Directory work/database cannot be removed.
+2024-11-06T21:52:05.484+01:00  INFO 12980 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-11-06T21:52:05.489+01:00  INFO 12980 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-11-06T21:52:12.527+01:00  INFO 12264 --- [restartedMain] es.storeapp.Application                  : Starting Application using Java 21.0.4 with PID 12264 (C:\Users\DIEGO\Desktop\Informatica\Master\Primero\APP\Practicas\Practica1\SAPP\store-app\target\classes started by DIEGO in C:\Users\DIEGO\Desktop\Informatica\Master\Primero\APP\Practicas\Practica1\SAPP\store-app)
+2024-11-06T21:52:12.528+01:00 DEBUG 12264 --- [restartedMain] es.storeapp.Application                  : Running with Spring Boot v3.1.0, Spring v6.0.9
+2024-11-06T21:52:12.529+01:00  INFO 12264 --- [restartedMain] es.storeapp.Application                  : No active profile set, falling back to 1 default profile: "default"
+2024-11-06T21:52:12.574+01:00  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\DIEGO\.m2\repository\org\apache\derby\derby\10.16.1.1\derby-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyshared.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_cs.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_de_DE.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_es.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_fr.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_hu.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_it.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ja_JP.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ko_KR.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_pl.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_pt_BR.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ru.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_zh_CN.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_zh_TW.jar
+2024-11-06T21:52:12.575+01:00  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\DIEGO\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyshared.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_cs.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_de_DE.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_es.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_fr.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_hu.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_it.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ja_JP.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ko_KR.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_pl.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_pt_BR.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ru.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_zh_CN.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_zh_TW.jar
+2024-11-06T21:52:12.576+01:00  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\DIEGO\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derby.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derbyclient.jar,file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derbynet.jar
+2024-11-06T21:52:12.576+01:00  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\DIEGO\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0\jaxb-core-2.3.0.jar referenced one or more files that do not exist: file:/C:/Users/DIEGO/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0/jaxb-api.jar
+2024-11-06T21:52:12.577+01:00  INFO 12264 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\DIEGO\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.0\jaxb-impl-2.3.0.jar referenced one or more files that do not exist: file:/C:/Users/DIEGO/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.0/jaxb-core.jar
+2024-11-06T21:52:12.577+01:00  INFO 12264 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-11-06T21:52:12.578+01:00  INFO 12264 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-11-06T21:52:13.548+01:00  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-11-06T21:52:13.583+01:00  INFO 12264 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 0 JPA repository interfaces.
+2024-11-06T21:52:14.326+01:00  INFO 12264 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8888 (http)
+2024-11-06T21:52:14.335+01:00  INFO 12264 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-11-06T21:52:14.335+01:00  INFO 12264 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2024-11-06T21:52:14.404+01:00  INFO 12264 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-11-06T21:52:14.404+01:00  INFO 12264 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1826 ms
+2024-11-06T21:52:15.000+01:00  INFO 12264 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-11-06T21:52:15.051+01:00  INFO 12264 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2024-11-06T21:52:15.053+01:00  INFO 12264 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2024-11-06T21:52:15.174+01:00  INFO 12264 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-11-06T21:52:15.301+01:00  INFO 12264 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-11-06T21:52:15.325+01:00  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-11-06T21:52:15.331+01:00  WARN 12264 --- [restartedMain] c.zaxxer.hikari.util.DriverDataSource    : Registered driver with driverClassName=org.apache.derby.jdbc.EmbeddedDriver was not found, trying direct instantiation.
+2024-11-06T21:52:15.638+01:00  INFO 12264 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-11-06T21:52:15.678+01:00  INFO 12264 --- [restartedMain] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.DerbyDialect, version: 10.16
+2024-11-06T21:52:15.988+01:00  INFO 12264 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-11-06T21:52:16.749+01:00  INFO 12264 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-11-06T21:52:16.752+01:00  INFO 12264 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-11-06T21:52:16.933+01:00  WARN 12264 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-11-06T21:52:17.116+01:00  INFO 12264 --- [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2024-11-06T21:52:18.098+01:00  INFO 12264 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-11-06T21:52:18.120+01:00  INFO 12264 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 15 endpoint(s) beneath base path '/actuator'
+2024-11-06T21:52:18.221+01:00  INFO 12264 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8888 (http) with context path ''
+2024-11-06T21:52:18.235+01:00  INFO 12264 --- [restartedMain] es.storeapp.Application                  : Started Application in 6.099 seconds (process running for 6.579)
+2024-11-06T21:52:22.658+01:00  INFO 12264 --- [http-nio-8888-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-06T21:52:22.790+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration started at 2024-11-06T21:52:22.790218100
+2024-11-06T21:52:24.243+01:00 ERROR 12264 --- [http-nio-8888-exec-1] e.s.web.exceptions.ErrorHandlingUtils    : Invalid parameters
+
+es.storeapp.business.exceptions.DuplicatedResourceException: Invalid parameters
+	at es.storeapp.business.utils.ExceptionGenerationUtils.toDuplicatedResourceException(ExceptionGenerationUtils.java:30) ~[classes/:na]
+	at es.storeapp.business.services.UserService.create(UserService.java:129) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.services.UserService$$SpringCGLIB$$0.create(<generated>) ~[classes/:na]
+	at es.storeapp.web.controller.UserController.doRegister(UserController.java:177) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-06T21:52:24.304+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration finished at 2024-11-06T21:52:24.304581600
+2024-11-06T21:52:25.089+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:52:25.089132
+2024-11-06T21:52:25.092+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:52:25.092772300
+2024-11-06T21:52:25.094+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:52:25.094648100
+2024-11-06T21:52:25.096+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/registration finished at 2024-11-06T21:52:25.096641800
+2024-11-06T21:52:25.096+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:52:25.096641800
+2024-11-06T21:52:25.097+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:52:25.097639300
+2024-11-06T21:52:25.110+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:52:25.110605400
+2024-11-06T21:52:25.116+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:25.116589900
+2024-11-06T21:52:25.117+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:25.116589900
+2024-11-06T21:52:25.118+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:25.118584200
+2024-11-06T21:52:25.118+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:25.118584200
+2024-11-06T21:52:25.119+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:25.119581600
+2024-11-06T21:52:25.120+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:25.119581600
+2024-11-06T21:52:25.121+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:25.120579
+2024-11-06T21:52:25.121+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:25.121583
+2024-11-06T21:52:25.122+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:25.122573
+2024-11-06T21:52:25.123+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:25.123570700
+2024-11-06T21:52:25.128+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:52:25.128556
+2024-11-06T21:52:25.130+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:52:25.130556500
+2024-11-06T21:52:25.123+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:25.123570700
+2024-11-06T21:52:25.125+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:25.125565
+2024-11-06T21:52:25.143+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:25.143516600
+2024-11-06T21:52:25.128+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:52:25.128556
+2024-11-06T21:52:25.130+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:52:25.130155700
+2024-11-06T21:52:25.135+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:52:25.135542700
+2024-11-06T21:52:25.149+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:52:25.149501500
+2024-11-06T21:52:25.150+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:25.150497900
+2024-11-06T21:52:25.156+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:25.156482200
+2024-11-06T21:52:25.158+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:52:25.158476900
+2024-11-06T21:52:25.156+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:25.156482200
+2024-11-06T21:52:25.155+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:25.155722700
+2024-11-06T21:52:25.165+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:25.165467600
+2024-11-06T21:52:25.158+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:25.158476900
+2024-11-06T21:52:25.162+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:25.162467200
+2024-11-06T21:52:25.165+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:25.165467600
+2024-11-06T21:52:25.168+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:25.168449700
+2024-11-06T21:52:25.165+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:25.165467600
+2024-11-06T21:52:25.169+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:52:25.168449700
+2024-11-06T21:52:25.169+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:52:25.169447
+2024-11-06T21:52:25.170+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:25.170451300
+2024-11-06T21:52:25.170+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:25.170451300
+2024-11-06T21:52:25.171+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:52:25.171441800
+2024-11-06T21:52:25.172+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:25.172439400
+2024-11-06T21:52:25.175+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:25.174434
+2024-11-06T21:52:25.179+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:25.178426
+2024-11-06T21:52:25.179+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:25.179423700
+2024-11-06T21:52:25.181+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:25.181416200
+2024-11-06T21:52:25.181+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:25.181416200
+2024-11-06T21:52:25.183+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:25.183410
+2024-11-06T21:52:25.532+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:52:25.532322300
+2024-11-06T21:52:25.547+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:52:25.547100400
+2024-11-06T21:52:25.553+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:25.553084500
+2024-11-06T21:52:25.556+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:25.556077900
+2024-11-06T21:52:25.559+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:25.559119900
+2024-11-06T21:52:25.562+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:25.561451700
+2024-11-06T21:52:25.587+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:52:25.586994600
+2024-11-06T21:52:25.593+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:25.593008
+2024-11-06T21:52:25.596+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:25.596971500
+2024-11-06T21:52:25.605+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:52:25.605942700
+2024-11-06T21:52:25.609+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:25.608936300
+2024-11-06T21:52:25.612+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:25.612398100
+2024-11-06T21:52:29.595+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration started at 2024-11-06T21:52:29.595095500
+2024-11-06T21:52:29.604+01:00 ERROR 12264 --- [http-nio-8888-exec-1] e.s.web.exceptions.ErrorHandlingUtils    : Invalid parameters
+
+es.storeapp.business.exceptions.DuplicatedResourceException: Invalid parameters
+	at es.storeapp.business.utils.ExceptionGenerationUtils.toDuplicatedResourceException(ExceptionGenerationUtils.java:30) ~[classes/:na]
+	at es.storeapp.business.services.UserService.create(UserService.java:129) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.services.UserService$$SpringCGLIB$$0.create(<generated>) ~[classes/:na]
+	at es.storeapp.web.controller.UserController.doRegister(UserController.java:177) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-06T21:52:29.624+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/registration finished at 2024-11-06T21:52:29.624001800
+2024-11-06T21:52:29.664+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/registration finished at 2024-11-06T21:52:29.664563100
+2024-11-06T21:52:29.699+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:52:29.699469900
+2024-11-06T21:52:29.704+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:52:29.704456900
+2024-11-06T21:52:29.701+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:52:29.700478400
+2024-11-06T21:52:29.701+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:52:29.701464600
+2024-11-06T21:52:29.704+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:52:29.704456900
+2024-11-06T21:52:29.705+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:52:29.705461300
+2024-11-06T21:52:29.711+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:29.711438400
+2024-11-06T21:52:29.713+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:29.713432600
+2024-11-06T21:52:29.718+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:29.718419800
+2024-11-06T21:52:29.720+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:29.720420100
+2024-11-06T21:52:29.713+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:29.713432600
+2024-11-06T21:52:29.714+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:29.714429800
+2024-11-06T21:52:29.715+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:29.715426400
+2024-11-06T21:52:29.725+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:29.725399600
+2024-11-06T21:52:29.718+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:29.718419800
+2024-11-06T21:52:29.723+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:29.723405200
+2024-11-06T21:52:29.724+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:52:29.724403200
+2024-11-06T21:52:29.724+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:29.724403200
+2024-11-06T21:52:29.729+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:52:29.729390400
+2024-11-06T21:52:29.725+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:29.725399600
+2024-11-06T21:52:29.730+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:52:29.730388300
+2024-11-06T21:52:29.732+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:52:29.732517500
+2024-11-06T21:52:29.731+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:52:29.731423200
+2024-11-06T21:52:29.735+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:52:29.735515300
+2024-11-06T21:52:29.739+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:29.739503300
+2024-11-06T21:52:29.747+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:29.747482800
+2024-11-06T21:52:29.755+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:29.755461500
+2024-11-06T21:52:29.748+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:29.748479700
+2024-11-06T21:52:29.755+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:29.755461500
+2024-11-06T21:52:29.742+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:29.742496200
+2024-11-06T21:52:29.757+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:29.757456500
+2024-11-06T21:52:29.757+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:29.757456500
+2024-11-06T21:52:29.758+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:29.758453400
+2024-11-06T21:52:29.758+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:29.758453400
+2024-11-06T21:52:29.759+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:52:29.759450900
+2024-11-06T21:52:29.760+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:52:29.760448700
+2024-11-06T21:52:29.764+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:52:29.764580800
+2024-11-06T21:52:29.761+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:29.761451700
+2024-11-06T21:52:29.764+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:29.764580800
+2024-11-06T21:52:29.765+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:52:29.765434600
+2024-11-06T21:52:29.768+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:29.767429200
+2024-11-06T21:52:29.768+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:29.768433100
+2024-11-06T21:52:29.769+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:29.769429900
+2024-11-06T21:52:29.771+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:29.771732
+2024-11-06T21:52:29.772+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:29.772461800
+2024-11-06T21:52:29.772+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:29.772428400
+2024-11-06T21:52:29.772+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:29.772461800
+2024-11-06T21:52:29.773+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:29.773413100
+2024-11-06T21:52:30.131+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:52:30.131419700
+2024-11-06T21:52:30.136+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:30.136406
+2024-11-06T21:52:30.137+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:30.137403800
+2024-11-06T21:52:30.147+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:52:30.147377600
+2024-11-06T21:52:30.157+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:30.157349800
+2024-11-06T21:52:30.158+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:30.158355600
+2024-11-06T21:52:30.175+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:52:30.175301500
+2024-11-06T21:52:30.187+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:30.185361800
+2024-11-06T21:52:30.193+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:30.192257300
+2024-11-06T21:52:30.209+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:52:30.209211500
+2024-11-06T21:52:30.217+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:30.216193900
+2024-11-06T21:52:30.218+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:30.217912100
+2024-11-06T21:52:32.587+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login started at 2024-11-06T21:52:32.587923800
+2024-11-06T21:52:32.590+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login finished at 2024-11-06T21:52:32.589596800
+2024-11-06T21:52:32.619+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/login finished at 2024-11-06T21:52:32.618518600
+2024-11-06T21:52:32.648+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:52:32.648599900
+2024-11-06T21:52:32.649+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:52:32.648599900
+2024-11-06T21:52:32.651+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:52:32.650668500
+2024-11-06T21:52:32.651+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:52:32.651182600
+2024-11-06T21:52:32.651+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:52:32.651862400
+2024-11-06T21:52:32.652+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:52:32.652413200
+2024-11-06T21:52:32.657+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:32.657430700
+2024-11-06T21:52:32.658+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:32.657430700
+2024-11-06T21:52:32.658+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:32.658428
+2024-11-06T21:52:32.658+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:32.658428
+2024-11-06T21:52:32.663+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:32.663415800
+2024-11-06T21:52:32.661+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:32.661559600
+2024-11-06T21:52:32.662+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:32.662418900
+2024-11-06T21:52:32.662+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:32.662418900
+2024-11-06T21:52:32.663+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:32.663415800
+2024-11-06T21:52:32.666+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:52:32.666406800
+2024-11-06T21:52:32.667+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:52:32.667403900
+2024-11-06T21:52:32.667+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:32.667403900
+2024-11-06T21:52:32.667+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:32.667403900
+2024-11-06T21:52:32.667+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:32.667403900
+2024-11-06T21:52:32.669+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:52:32.669398800
+2024-11-06T21:52:32.671+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:52:32.671393500
+2024-11-06T21:52:32.672+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:52:32.672390500
+2024-11-06T21:52:32.678+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:32.678375300
+2024-11-06T21:52:32.672+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:52:32.672390500
+2024-11-06T21:52:32.690+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:32.690382300
+2024-11-06T21:52:32.673+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:32.673388200
+2024-11-06T21:52:32.693+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:32.693589900
+2024-11-06T21:52:32.681+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:32.681366500
+2024-11-06T21:52:32.695+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:32.695579400
+2024-11-06T21:52:32.683+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:32.683360900
+2024-11-06T21:52:32.697+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:32.697573800
+2024-11-06T21:52:32.688+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:32.688575
+2024-11-06T21:52:32.694+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:52:32.693589900
+2024-11-06T21:52:32.695+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:32.695579400
+2024-11-06T21:52:32.697+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:52:32.697573800
+2024-11-06T21:52:32.698+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:32.698580600
+2024-11-06T21:52:32.698+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:52:32.698580600
+2024-11-06T21:52:32.698+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:32.698580600
+2024-11-06T21:52:32.699+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:52:32.699572100
+2024-11-06T21:52:32.701+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:32.701667100
+2024-11-06T21:52:32.702+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:32.702560600
+2024-11-06T21:52:32.701+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:32.701667100
+2024-11-06T21:52:32.704+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:32.704554800
+2024-11-06T21:52:32.704+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:32.704554800
+2024-11-06T21:52:32.706+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:32.706550500
+2024-11-06T21:52:32.706+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:32.706550500
+2024-11-06T21:52:32.707+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:32.707569300
+2024-11-06T21:52:33.041+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:52:33.041191300
+2024-11-06T21:52:33.050+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:33.050166200
+2024-11-06T21:52:33.051+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:33.051164100
+2024-11-06T21:52:33.091+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:52:33.091130200
+2024-11-06T21:52:33.099+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:33.099035
+2024-11-06T21:52:33.100+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:33.100033500
+2024-11-06T21:52:33.147+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:52:33.147176800
+2024-11-06T21:52:33.150+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:33.150899300
+2024-11-06T21:52:33.151+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:33.151897200
+2024-11-06T21:52:33.167+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:52:33.167860600
+2024-11-06T21:52:33.170+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:33.170851600
+2024-11-06T21:52:33.172+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:33.172848
+2024-11-06T21:52:36.194+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login started at 2024-11-06T21:52:36.194955100
+2024-11-06T21:52:36.530+01:00 ERROR 12264 --- [http-nio-8888-exec-3] es.storeapp.business.entities.User       : No result found for query [SELECT u FROM User u WHERE u.email = :email AND u.password = :password]
+
+jakarta.persistence.NoResultException: No result found for query [SELECT u FROM User u WHERE u.email = :email AND u.password = :password]
+	at org.hibernate.query.spi.AbstractSelectionQuery.getSingleResult(AbstractSelectionQuery.java:476) ~[hibernate-core-6.2.2.Final.jar:6.2.2.Final]
+	at es.storeapp.business.repositories.UserRepository.findByEmailAndPassword(UserRepository.java:38) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.repositories.UserRepository$$SpringCGLIB$$0.findByEmailAndPassword(<generated>) ~[classes/:na]
+	at es.storeapp.business.services.UserService.login(UserService.java:68) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.services.UserService$$SpringCGLIB$$0.login(<generated>) ~[classes/:na]
+	at es.storeapp.web.controller.UserController.doLogin(UserController.java:134) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-06T21:52:36.548+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.controller.UserController        : User bob@acme.com not logged in 
+2024-11-06T21:52:36.548+01:00 ERROR 12264 --- [http-nio-8888-exec-3] e.s.web.exceptions.ErrorHandlingUtils    : Invalid credentials
+
+es.storeapp.business.exceptions.AuthenticationException: Invalid credentials
+	at es.storeapp.business.utils.ExceptionGenerationUtils.toAuthenticationException(ExceptionGenerationUtils.java:37) ~[classes/:na]
+	at es.storeapp.business.services.UserService.login(UserService.java:70) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:343) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:391) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:750) ~[spring-aop-6.0.9.jar:6.0.9]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:702) ~[spring-aop-6.0.9.jar:6.0.9]
+	at es.storeapp.business.services.UserService$$SpringCGLIB$$0.login(<generated>) ~[classes/:na]
+	at es.storeapp.web.controller.UserController.doLogin(UserController.java:134) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-06T21:52:36.570+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login finished at 2024-11-06T21:52:36.570472500
+2024-11-06T21:52:36.590+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/login finished at 2024-11-06T21:52:36.590560800
+2024-11-06T21:52:36.632+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:52:36.632274700
+2024-11-06T21:52:36.632+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:52:36.631277400
+2024-11-06T21:52:36.634+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:52:36.634269200
+2024-11-06T21:52:36.635+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:52:36.635267600
+2024-11-06T21:52:36.636+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:52:36.636263500
+2024-11-06T21:52:36.638+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:36.638258200
+2024-11-06T21:52:36.640+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:36.640253300
+2024-11-06T21:52:36.640+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:36.640253300
+2024-11-06T21:52:36.640+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:36.640253300
+2024-11-06T21:52:36.641+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:36.641250700
+2024-11-06T21:52:36.644+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:36.644316100
+2024-11-06T21:52:36.641+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:52:36.641250700
+2024-11-06T21:52:36.643+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:36.642247700
+2024-11-06T21:52:36.647+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:52:36.646236800
+2024-11-06T21:52:36.643+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:36.643251
+2024-11-06T21:52:36.644+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:36.644316100
+2024-11-06T21:52:36.647+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:52:36.647234100
+2024-11-06T21:52:36.647+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:36.647234100
+2024-11-06T21:52:36.650+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:36.650226800
+2024-11-06T21:52:36.651+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:52:36.651224900
+2024-11-06T21:52:36.652+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:52:36.652225300
+2024-11-06T21:52:36.656+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:36.656157200
+2024-11-06T21:52:36.658+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:52:36.658160600
+2024-11-06T21:52:36.658+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:36.658160600
+2024-11-06T21:52:36.666+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:36.666309900
+2024-11-06T21:52:36.672+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:36.672293
+2024-11-06T21:52:36.675+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:36.675285200
+2024-11-06T21:52:36.666+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:36.666309900
+2024-11-06T21:52:36.667+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:36.667306600
+2024-11-06T21:52:36.677+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:36.677340800
+2024-11-06T21:52:36.668+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:36.668303600
+2024-11-06T21:52:36.674+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:52:36.673456300
+2024-11-06T21:52:36.676+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:52:36.676288400
+2024-11-06T21:52:36.678+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:36.678288700
+2024-11-06T21:52:36.679+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:36.679357700
+2024-11-06T21:52:36.681+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:52:36.681269200
+2024-11-06T21:52:36.681+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:52:36.681269200
+2024-11-06T21:52:36.681+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:52:36.681269200
+2024-11-06T21:52:36.683+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:36.683603500
+2024-11-06T21:52:36.684+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:36.682275
+2024-11-06T21:52:36.685+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:36.685258800
+2024-11-06T21:52:36.686+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:36.686256200
+2024-11-06T21:52:36.686+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:36.686256200
+2024-11-06T21:52:36.686+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:36.686256200
+2024-11-06T21:52:36.687+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:36.687252900
+2024-11-06T21:52:36.687+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:36.687252900
+2024-11-06T21:52:36.689+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:36.689248200
+2024-11-06T21:52:36.691+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:36.691243100
+2024-11-06T21:52:36.975+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:52:36.975987300
+2024-11-06T21:52:36.979+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:36.979976400
+2024-11-06T21:52:36.979+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:36.979976400
+2024-11-06T21:52:36.990+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:52:36.990286700
+2024-11-06T21:52:36.995+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:36.995937700
+2024-11-06T21:52:36.996+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:36.996930400
+2024-11-06T21:52:37.011+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:52:37.011890
+2024-11-06T21:52:37.015+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:37.015897500
+2024-11-06T21:52:37.017+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:37.017875900
+2024-11-06T21:52:37.029+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:52:37.029842500
+2024-11-06T21:52:37.034+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:37.034837700
+2024-11-06T21:52:37.035+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:37.035831600
+2024-11-06T21:52:39.181+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/sendEmail started at 2024-11-06T21:52:39.181337400
+2024-11-06T21:52:39.182+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/sendEmail finished at 2024-11-06T21:52:39.182464400
+2024-11-06T21:52:39.199+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/sendEmail finished at 2024-11-06T21:52:39.199321400
+2024-11-06T21:52:39.237+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-06T21:52:39.237296
+2024-11-06T21:52:39.240+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-06T21:52:39.240227300
+2024-11-06T21:52:39.240+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-06T21:52:39.240227300
+2024-11-06T21:52:39.244+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-06T21:52:39.244169300
+2024-11-06T21:52:39.244+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-06T21:52:39.244169300
+2024-11-06T21:52:39.244+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-06T21:52:39.244169300
+2024-11-06T21:52:39.244+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:39.244169300
+2024-11-06T21:52:39.250+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:39.250153400
+2024-11-06T21:52:39.251+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-06T21:52:39.251152100
+2024-11-06T21:52:39.250+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-06T21:52:39.250153400
+2024-11-06T21:52:39.250+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:39.250153400
+2024-11-06T21:52:39.257+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-06T21:52:39.257136200
+2024-11-06T21:52:39.252+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:39.252148700
+2024-11-06T21:52:39.252+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:39.252148700
+2024-11-06T21:52:39.254+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:39.254144700
+2024-11-06T21:52:39.259+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-06T21:52:39.259971900
+2024-11-06T21:52:39.258+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-06T21:52:39.257136200
+2024-11-06T21:52:39.259+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-06T21:52:39.259454
+2024-11-06T21:52:39.259+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-06T21:52:39.259971900
+2024-11-06T21:52:39.263+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-06T21:52:39.263968900
+2024-11-06T21:52:39.260+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-06T21:52:39.260976500
+2024-11-06T21:52:39.262+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-06T21:52:39.262971400
+2024-11-06T21:52:39.262+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-06T21:52:39.262971400
+2024-11-06T21:52:39.269+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:39.269707600
+2024-11-06T21:52:39.269+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:39.269707600
+2024-11-06T21:52:39.270+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-06T21:52:39.270705700
+2024-11-06T21:52:39.271+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:39.271703500
+2024-11-06T21:52:39.275+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:39.275696300
+2024-11-06T21:52:39.277+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-06T21:52:39.277685800
+2024-11-06T21:52:39.277+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-06T21:52:39.277685800
+2024-11-06T21:52:39.278+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:39.278683
+2024-11-06T21:52:39.281+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-06T21:52:39.281674600
+2024-11-06T21:52:39.282+01:00 DEBUG 12264 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-06T21:52:39.282673800
+2024-11-06T21:52:39.282+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:39.282673800
+2024-11-06T21:52:39.283+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-06T21:52:39.283669900
+2024-11-06T21:52:39.281+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-06T21:52:39.281674600
+2024-11-06T21:52:39.283+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-06T21:52:39.283669900
+2024-11-06T21:52:39.283+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-06T21:52:39.283669900
+2024-11-06T21:52:39.284+01:00 DEBUG 12264 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-06T21:52:39.284667500
+2024-11-06T21:52:39.286+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-06T21:52:39.285666300
+2024-11-06T21:52:39.288+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:39.288004700
+2024-11-06T21:52:39.288+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:39.288004700
+2024-11-06T21:52:39.288+01:00 DEBUG 12264 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-06T21:52:39.288668800
+2024-11-06T21:52:39.288+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:39.288668800
+2024-11-06T21:52:39.288+01:00 DEBUG 12264 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-06T21:52:39.288668800
+2024-11-06T21:52:39.289+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:39.289687100
+2024-11-06T21:52:39.289+01:00 DEBUG 12264 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-06T21:52:39.289687100
+2024-11-06T21:52:39.294+01:00 DEBUG 12264 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-06T21:52:39.294643
+2024-11-06T21:52:39.672+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-06T21:52:39.672698300
+2024-11-06T21:52:39.685+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:39.684661300
+2024-11-06T21:52:39.686+01:00 DEBUG 12264 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-06T21:52:39.686656500
+2024-11-06T21:52:39.711+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-06T21:52:39.710592500
+2024-11-06T21:52:39.720+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:39.720564400
+2024-11-06T21:52:39.778+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-06T21:52:39.778277800
+2024-11-06T21:52:39.781+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-06T21:52:39.781270100
+2024-11-06T21:52:39.793+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:39.793300600
+2024-11-06T21:52:39.800+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-06T21:52:39.800218500
+2024-11-06T21:52:39.801+01:00 DEBUG 12264 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-06T21:52:39.801224800
+2024-11-06T21:52:39.804+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:39.804220800
+2024-11-06T21:52:39.805+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:39.805396600
+2024-11-06T21:52:43.819+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/sendEmail started at 2024-11-06T21:52:43.819283400

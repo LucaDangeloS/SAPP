@@ -2,8 +2,8 @@
 
 ### Vulnerabilidades arregladas:
 - SQL Injection [X]
-- JavaScript Injection []
-- Exposición de información sensible en mensajes de error. []
+- JavaScript Injection [X]
+- Exposición de información sensible en mensajes de error. [X]
 - Cookie persistente funcional después de cerrar sesión. []
 - Fijación de la sesión. []
 - Reescritura de URL. []
