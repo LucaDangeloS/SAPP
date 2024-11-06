@@ -17,11 +17,11 @@ import org.springframework.core.GenericTypeResolver;
 public abstract class AbstractRepository<T> {
 
     protected final Logger logger;
-    
+
     private static final String FIND_ALL_QUERY = "SELECT t FROM {0} t";
     private static final String FIND_ALL_ORDERED_QUERY = "SELECT t FROM {0} t ORDER BY t.{1}";
-    private static final String FIND_BY_TEXT_ATTRIBUTE_QUERY = "SELECT t FROM {0} t WHERE t.{1} = ''{2}'' ORDER BY t.{3}";
-    
+    private static final String FIND_BY_TEXT_ATTRIBUTE_QUERY = "SELECT t FROM {0} t WHERE t.{1} = :value ORDER BY t.{3}";
+
     private final Class<T> genericType;
 
     @PersistenceContext
@@ -29,7 +29,7 @@ public abstract class AbstractRepository<T> {
 
     @Autowired
     ExceptionGenerationUtils exceptionGenerationUtils;
-    
+
     public AbstractRepository() {
         this.genericType = (Class<T>) GenericTypeResolver.resolveTypeArgument(getClass(), AbstractRepository.class);
         this.logger = LoggerFactory.getLogger(this.genericType);
@@ -44,7 +44,7 @@ public abstract class AbstractRepository<T> {
         entityManager.merge(entity);
         return entity;
     }
-    
+
     public void remove(T entity) {
         entityManager.remove(entity);
     }
@@ -58,29 +58,30 @@ public abstract class AbstractRepository<T> {
             return t;
         } catch(NoResultException e) {
             logger.error(e.getMessage(), e);
-            throw exceptionGenerationUtils.toInstanceNotFoundException(id, genericType.getSimpleName(), 
+            throw exceptionGenerationUtils.toInstanceNotFoundException(id, genericType.getSimpleName(),
                     Constants.INSTANCE_NOT_FOUND_MESSAGE);
         }
     }
-    
+
     @SuppressWarnings("unchecked")
     public List<T> findAll() {
-        Query query = entityManager.createQuery(MessageFormat.format(FIND_ALL_QUERY, 
+        Query query = entityManager.createQuery(MessageFormat.format(FIND_ALL_QUERY,
                 genericType.getSimpleName()));
         return (List<T>) query.getResultList();
     }
-    
+
     @SuppressWarnings("unchecked")
     public List<T> findAll(String orderColumn) {
-        Query query = entityManager.createQuery(MessageFormat.format(FIND_ALL_ORDERED_QUERY, 
+        Query query = entityManager.createQuery(MessageFormat.format(FIND_ALL_ORDERED_QUERY,
                 genericType.getSimpleName(), orderColumn));
         return (List<T>) query.getResultList();
     }
-    
+
     @SuppressWarnings("unchecked")
     public List<T> findByStringAttribute(String attribute, String value, String orderColumn) {
-        Query query = entityManager.createQuery(MessageFormat.format(FIND_BY_TEXT_ATTRIBUTE_QUERY, 
-                genericType.getSimpleName(), attribute, value, orderColumn));
+        Query query = entityManager.createQuery(MessageFormat.format(FIND_BY_TEXT_ATTRIBUTE_QUERY,
+                genericType.getSimpleName(), attribute, orderColumn));
+        query.setParameter("value", value);
         return (List<T>) query.getResultList();
     }
 }

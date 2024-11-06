@@ -8,15 +8,15 @@ import org.springframework.stereotype.Repository;
 
 @Repository
 public class ProductRepository extends AbstractRepository<Product> {
-    
-    private static final String FIND_BY_CATEGORY_QUERY = 
-            "SELECT p FROM Product p WHERE p.category.name = ''{0}'' ORDER BY p.{1}";
-    
+
+    private static final String FIND_BY_CATEGORY_QUERY =
+            "SELECT p FROM Product p WHERE p.category.name = :category ORDER BY p.{1}";
+
     @SuppressWarnings("unchecked")
     public List<Product> findByCategory(String category, String orderColumn) {
-        Query query = entityManager.createQuery(MessageFormat.format(FIND_BY_CATEGORY_QUERY, 
-                category, orderColumn));
+        Query query = entityManager.createQuery(FIND_BY_CATEGORY_QUERY.replace("{1}", orderColumn));
+        query.setParameter("category", category);
         return (List<Product>) query.getResultList();
     }
-    
+
 }

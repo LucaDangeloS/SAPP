@@ -1,5 +1,31 @@
 # SAPP
 
 ### Vulnerabilidades arregladas:
-- [X] Arreglado 
-- [ ] Sin arreglar
+- SQL Injection [X]
+- JavaScript Injection []
+- Exposición de información sensible en mensajes de error. []
+- Cookie persistente funcional después de cerrar sesión. []
+- Fijación de la sesión. []
+- Reescritura de URL. []
+- CSRF. []
+- Cookies sin HttpOnly, Secure y SameSite. []
+- Tiempo excesivo de duración de la cookie persistente. []
+- Secuestro de la sesión. []
+- Seguridad baja a la hora de cambiar contraseña en caso de olvidar. []
+- Caducidad token cambiar contraseña. []
+- URL recuperar contraseña caracteres especiales. []
+- No se validan datos introducidos por el usuario en el lado del servidor. []
+- Carga de archivos sin restricciones. []
+- Deserialización insegura. []
+- Redirección URL no controlada. []
+- Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
+- SALT fijo. []
+- Clickjacking. []
+- Librerias vulnerables. []
+- Path Traversal. []
+- No verifica propietario (carrito y órdenes). []
+- Uso de HTTP. []
+- Información sensible en logs. []
+
+
+
