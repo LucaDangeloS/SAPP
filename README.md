@@ -1,6 +1,5 @@
 # SAPP
----
 
-Vulnerabilidades arregladas:
+###Vulnerabilidades arregladas:
 - [X] Arreglado 
 - [ ] Sin arreglar
