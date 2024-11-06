@@ -4,4 +4,4 @@ MUNICS SAPP subject
 
 Vulnerabilidades arregladas:
 - [X] Arreglado 
-- [] Sin arreglar
+- [ ] Sin arreglar
