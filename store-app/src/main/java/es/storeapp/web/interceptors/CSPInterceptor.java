@@ -13,6 +13,7 @@ public class CSPInterceptor implements HandlerInterceptor {
             "default-src * 'self'; " +
             "img-src * 'self' data:; " +
             "script-src  * 'self' 'unsafe-eval' 'unsafe-inline'; " +
+            "frame-ancestors 'none';" +
             "style-src   * 'self' 'unsafe-inline';");
         return true;
     }

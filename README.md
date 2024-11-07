@@ -20,7 +20,7 @@
 - Redirección URL no controlada. []
 - Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
 - SALT fijo. []
-- Clickjacking. []
+- Clickjacking. [X]
 - Librerias vulnerables. []
 - Path Traversal. []
 - Mostrar trazado de error. [X]
