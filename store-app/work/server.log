@@ -12433,3 +12433,682 @@ es.storeapp.business.exceptions.AuthenticationException: Invalid credentials
 2024-11-06T21:52:39.804+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:39.804220800
 2024-11-06T21:52:39.805+01:00 DEBUG 12264 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-06T21:52:39.805396600
 2024-11-06T21:52:43.819+01:00 DEBUG 12264 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/sendEmail started at 2024-11-06T21:52:43.819283400
+2024-11-07T16:12:34.183+01:00  INFO 16440 --- [restartedMain] es.storeapp.Application                  : Starting Application using Java 21.0.4 with PID 16440 (D:\Documents\MUNICS\APP\Practica1\SAPP\store-app\target\classes started by Miguel in D:\Documents\MUNICS\APP\Practica1\SAPP\store-app)
+2024-11-07T16:12:34.185+01:00 DEBUG 16440 --- [restartedMain] es.storeapp.Application                  : Running with Spring Boot v3.1.0, Spring v6.0.9
+2024-11-07T16:12:34.187+01:00  INFO 16440 --- [restartedMain] es.storeapp.Application                  : No active profile set, falling back to 1 default profile: "default"
+2024-11-07T16:12:34.238+01:00  INFO 16440 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\Miguel\.m2\repository\org\apache\derby\derby\10.16.1.1\derby-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyshared.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_cs.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_de_DE.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_es.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_fr.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_hu.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_it.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ja_JP.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ko_KR.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_pl.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_pt_BR.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_ru.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_zh_CN.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derby/10.16.1.1/derbyLocale_zh_TW.jar
+2024-11-07T16:12:34.239+01:00  INFO 16440 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\Miguel\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyshared.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_cs.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_de_DE.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_es.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_fr.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_hu.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_it.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ja_JP.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ko_KR.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_pl.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_pt_BR.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_ru.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_zh_CN.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbyshared/10.16.1.1/derbyLocale_zh_TW.jar
+2024-11-07T16:12:34.243+01:00  INFO 16440 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\Miguel\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar referenced one or more files that do not exist: file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derby.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derbyclient.jar,file:/C:/Users/Miguel/.m2/repository/org/apache/derby/derbytools/10.16.1.1/derbynet.jar
+2024-11-07T16:12:34.243+01:00  INFO 16440 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\Miguel\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0\jaxb-core-2.3.0.jar referenced one or more files that do not exist: file:/C:/Users/Miguel/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0/jaxb-api.jar
+2024-11-07T16:12:34.244+01:00  INFO 16440 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\Miguel\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.0\jaxb-impl-2.3.0.jar referenced one or more files that do not exist: file:/C:/Users/Miguel/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.0/jaxb-core.jar
+2024-11-07T16:12:34.244+01:00  INFO 16440 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-11-07T16:12:34.245+01:00  INFO 16440 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-11-07T16:12:35.491+01:00  INFO 16440 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-11-07T16:12:35.519+01:00  INFO 16440 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 JPA repository interfaces.
+2024-11-07T16:12:36.245+01:00  INFO 16440 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8888 (http)
+2024-11-07T16:12:36.255+01:00  INFO 16440 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-11-07T16:12:36.256+01:00  INFO 16440 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.8]
+2024-11-07T16:12:36.340+01:00  INFO 16440 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-11-07T16:12:36.340+01:00  INFO 16440 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2094 ms
+2024-11-07T16:12:36.816+01:00  INFO 16440 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-11-07T16:12:36.904+01:00  INFO 16440 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.2.2.Final
+2024-11-07T16:12:36.908+01:00  INFO 16440 --- [restartedMain] org.hibernate.cfg.Environment            : HHH000406: Using bytecode reflection optimizer
+2024-11-07T16:12:37.038+01:00  INFO 16440 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-11-07T16:12:37.163+01:00  INFO 16440 --- [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-11-07T16:12:37.180+01:00  INFO 16440 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-11-07T16:12:37.184+01:00  WARN 16440 --- [restartedMain] c.zaxxer.hikari.util.DriverDataSource    : Registered driver with driverClassName=org.apache.derby.jdbc.EmbeddedDriver was not found, trying direct instantiation.
+2024-11-07T16:12:37.360+01:00  INFO 16440 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-11-07T16:12:37.392+01:00  INFO 16440 --- [restartedMain] org.hibernate.orm.dialect                : HHH035001: Using dialect: org.hibernate.dialect.DerbyDialect, version: 10.16
+2024-11-07T16:12:37.745+01:00  INFO 16440 --- [restartedMain] o.h.b.i.BytecodeProviderInitiator        : HHH000021: Bytecode provider name : bytebuddy
+2024-11-07T16:12:38.547+01:00  INFO 16440 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-11-07T16:12:38.551+01:00  INFO 16440 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-11-07T16:12:38.736+01:00  WARN 16440 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-11-07T16:12:38.899+01:00  INFO 16440 --- [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2024-11-07T16:12:39.877+01:00  INFO 16440 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-11-07T16:12:39.887+01:00  INFO 16440 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 15 endpoint(s) beneath base path '/actuator'
+2024-11-07T16:12:39.991+01:00  INFO 16440 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8888 (http) with context path ''
+2024-11-07T16:12:40.006+01:00  INFO 16440 --- [restartedMain] es.storeapp.Application                  : Started Application in 6.441 seconds (process running for 7.044)
+2024-11-07T16:13:30.237+01:00  INFO 16440 --- [http-nio-8888-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-11-07T16:13:30.506+01:00 ERROR 16440 --- [http-nio-8888-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>] with root cause
+
+javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-07T16:13:30.523+01:00 ERROR 16440 --- [http-nio-8888-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] threw exception
+
+javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:642) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:410) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:340) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:277) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:358) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:222) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.throwable(StandardHostValve.java:304) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-07T16:13:30.526+01:00 ERROR 16440 --- [http-nio-8888-exec-1] o.a.c.c.C.[Tomcat].[localhost]           : Exception Processing ErrorPage[errorCode=0, location=/Error]
+
+jakarta.servlet.ServletException: Request processing failed: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1019) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:642) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:410) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:340) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:277) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:358) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:222) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.throwable(StandardHostValve.java:304) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	... 39 common frames omitted
+
+2024-11-07T16:13:40.369+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ started at 2024-11-07T16:13:40.369221700
+2024-11-07T16:13:41.474+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.controller.HomeController        : Home categories: [Category{categoryId=1, name=Laptops, description=Lightweight, Everyday Computing and Desktop Replacement, icon=fa-laptop, highlighted=true}, Category{categoryId=2, name=Cameras, description=Standard Compact, Zoom Compact, Adventure Cameras, Advanced Compact and Super-Zoom, icon=fa-camera, highlighted=true}, Category{categoryId=3, name=Mobile Phones, description=Smart Phones, Camera Phones, Music Phones, 5G Phones and Basic Phones, icon=fa-mobile-alt, highlighted=true}, Category{categoryId=4, name=TV, description=LCD, LED and OLED, icon=fa-tv, highlighted=true}]
+2024-11-07T16:13:41.480+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ finished at 2024-11-07T16:13:41.480933600
+2024-11-07T16:13:42.080+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/ finished at 2024-11-07T16:13:42.080100
+2024-11-07T16:13:42.114+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-07T16:13:42.114994600
+2024-11-07T16:13:42.114+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-07T16:13:42.114994600
+2024-11-07T16:13:42.130+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-07T16:13:42.130952300
+2024-11-07T16:13:42.132+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-07T16:13:42.132946200
+2024-11-07T16:13:42.132+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-07T16:13:42.132946200
+2024-11-07T16:13:42.136+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-07T16:13:42.136934800
+2024-11-07T16:13:42.143+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:13:42.143925200
+2024-11-07T16:13:42.144+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:13:42.144914500
+2024-11-07T16:13:42.145+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:13:42.145912300
+2024-11-07T16:13:42.144+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:13:42.144914500
+2024-11-07T16:13:42.144+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:13:42.144914500
+2024-11-07T16:13:42.145+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:13:42.145912300
+2024-11-07T16:13:42.148+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:13:42.148904300
+2024-11-07T16:13:42.145+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:13:42.145912300
+2024-11-07T16:13:42.146+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:13:42.146909300
+2024-11-07T16:13:42.146+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:13:42.146909300
+2024-11-07T16:13:42.147+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:13:42.147906100
+2024-11-07T16:13:42.155+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-07T16:13:42.155885100
+2024-11-07T16:13:42.156+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-07T16:13:42.156881600
+2024-11-07T16:13:42.156+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-07T16:13:42.156881600
+2024-11-07T16:13:42.158+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-07T16:13:42.158885200
+2024-11-07T16:13:42.161+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:13:42.161478800
+2024-11-07T16:13:42.164+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-07T16:13:42.163866
+2024-11-07T16:13:42.170+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-07T16:13:42.170029500
+2024-11-07T16:13:42.176+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:13:42.176829300
+2024-11-07T16:13:42.170+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:13:42.170029500
+2024-11-07T16:13:42.182+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:13:42.182816100
+2024-11-07T16:13:42.172+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:13:42.171847100
+2024-11-07T16:13:42.177+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:13:42.176829300
+2024-11-07T16:13:42.183+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:13:42.183810600
+2024-11-07T16:13:42.184+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:13:42.184807800
+2024-11-07T16:13:42.187+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:13:42.187800200
+2024-11-07T16:13:42.200+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:13:42.199768700
+2024-11-07T16:13:42.189+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:13:42.189794700
+2024-11-07T16:13:42.191+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-07T16:13:42.191803800
+2024-11-07T16:13:42.194+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-07T16:13:42.194780600
+2024-11-07T16:13:42.197+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:13:42.197772600
+2024-11-07T16:13:42.203+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-07T16:13:42.203756700
+2024-11-07T16:13:42.205+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:13:42.205752800
+2024-11-07T16:13:42.205+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-07T16:13:42.205752800
+2024-11-07T16:13:42.210+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:13:42.210738700
+2024-11-07T16:13:42.215+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:13:42.215748300
+2024-11-07T16:13:42.211+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:13:42.211736200
+2024-11-07T16:13:42.214+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:13:42.214153
+2024-11-07T16:13:42.214+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:13:42.214153
+2024-11-07T16:13:42.223+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:13:42.223704500
+2024-11-07T16:13:42.224+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:13:42.224701700
+2024-11-07T16:13:42.224+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:13:42.224701700
+2024-11-07T16:13:42.541+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-07T16:13:42.541902700
+2024-11-07T16:13:42.560+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-07T16:13:42.560026
+2024-11-07T16:13:42.560+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:13:42.560857300
+2024-11-07T16:13:42.561+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:13:42.561849500
+2024-11-07T16:13:42.572+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:13:42.572819700
+2024-11-07T16:13:42.573+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:13:42.573817900
+2024-11-07T16:13:42.611+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-07T16:13:42.611952200
+2024-11-07T16:13:42.618+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:13:42.618698900
+2024-11-07T16:13:42.620+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:13:42.620036500
+2024-11-07T16:13:45.094+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login started at 2024-11-07T16:13:45.094160500
+2024-11-07T16:13:45.108+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login finished at 2024-11-07T16:13:45.108171200
+2024-11-07T16:13:45.157+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/login finished at 2024-11-07T16:13:45.157290500
+2024-11-07T16:13:45.199+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-07T16:13:45.198891200
+2024-11-07T16:13:45.204+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-07T16:13:45.204862500
+2024-11-07T16:13:45.206+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-07T16:13:45.206875
+2024-11-07T16:13:45.219+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-07T16:13:45.218826300
+2024-11-07T16:13:45.209+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:13:45.209925600
+2024-11-07T16:13:45.211+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:13:45.211845400
+2024-11-07T16:13:45.219+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-07T16:13:45.219822900
+2024-11-07T16:13:45.219+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-07T16:13:45.219822900
+2024-11-07T16:13:45.222+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:13:45.222164
+2024-11-07T16:13:45.222+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:13:45.222817400
+2024-11-07T16:13:45.223+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:13:45.223812500
+2024-11-07T16:13:45.223+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:13:45.223812500
+2024-11-07T16:13:45.230+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:13:45.230808600
+2024-11-07T16:13:45.235+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:13:45.235780800
+2024-11-07T16:13:45.232+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:13:45.232789200
+2024-11-07T16:13:45.233+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-07T16:13:45.233785700
+2024-11-07T16:13:45.233+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:13:45.233785700
+2024-11-07T16:13:45.235+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:13:45.235780800
+2024-11-07T16:13:45.235+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-07T16:13:45.235780800
+2024-11-07T16:13:45.237+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:13:45.237775500
+2024-11-07T16:13:45.239+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-07T16:13:45.239770200
+2024-11-07T16:13:45.250+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-07T16:13:45.250740700
+2024-11-07T16:13:45.251+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-07T16:13:45.250740700
+2024-11-07T16:13:45.242+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:13:45.242103500
+2024-11-07T16:13:45.270+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:13:45.270686700
+2024-11-07T16:13:45.275+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:13:45.275679700
+2024-11-07T16:13:45.254+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-07T16:13:45.253733
+2024-11-07T16:13:45.258+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:13:45.258718800
+2024-11-07T16:13:45.279+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:13:45.279662200
+2024-11-07T16:13:45.260+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:13:45.259963700
+2024-11-07T16:13:45.280+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-07T16:13:45.280662400
+2024-11-07T16:13:45.283+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:13:45.283694600
+2024-11-07T16:13:45.283+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-07T16:13:45.283694600
+2024-11-07T16:13:45.284+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:13:45.284657700
+2024-11-07T16:13:45.270+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:13:45.270686700
+2024-11-07T16:13:45.277+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:13:45.277682300
+2024-11-07T16:13:45.288+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-07T16:13:45.288639300
+2024-11-07T16:13:45.294+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:13:45.294853400
+2024-11-07T16:13:45.290+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:13:45.289636900
+2024-11-07T16:13:45.290+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:13:45.290635100
+2024-11-07T16:13:45.292+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:13:45.292643300
+2024-11-07T16:13:45.295+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-07T16:13:45.295620800
+2024-11-07T16:13:45.296+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:13:45.296617500
+2024-11-07T16:13:45.298+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:13:45.298611800
+2024-11-07T16:13:45.301+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:13:45.300607500
+2024-11-07T16:13:45.306+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:13:45.306590800
+2024-11-07T16:13:45.310+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:13:45.310579400
+2024-11-07T16:13:45.312+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:13:45.312602600
+2024-11-07T16:13:45.684+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-07T16:13:45.684581
+2024-11-07T16:13:45.689+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:13:45.689567600
+2024-11-07T16:13:45.690+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:13:45.689567600
+2024-11-07T16:13:45.703+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-07T16:13:45.703529500
+2024-11-07T16:13:45.710+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:13:45.710511400
+2024-11-07T16:13:45.711+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:13:45.710511400
+2024-11-07T16:13:45.728+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-07T16:13:45.728462900
+2024-11-07T16:13:45.734+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:13:45.734470700
+2024-11-07T16:13:45.737+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:13:45.736469200
+2024-11-07T16:13:45.754+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js started at 2024-11-07T16:13:45.754393400
+2024-11-07T16:13:45.758+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-07T16:13:45.758039100
+2024-11-07T16:13:45.758+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/security.js finished at 2024-11-07T16:13:45.758386500
+2024-11-07T16:14:03.454+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login started at 2024-11-07T16:14:03.454971700
+2024-11-07T16:14:03.936+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.controller.UserController        : User diego@acme.com logged in
+2024-11-07T16:14:03.965+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/login finished at 2024-11-07T16:14:03.965251500
+2024-11-07T16:14:03.979+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/login finished at 2024-11-07T16:14:03.979209900
+2024-11-07T16:14:03.996+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ started at 2024-11-07T16:14:03.996118300
+2024-11-07T16:14:04.008+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.controller.HomeController        : Home categories: [Category{categoryId=1, name=Laptops, description=Lightweight, Everyday Computing and Desktop Replacement, icon=fa-laptop, highlighted=true}, Category{categoryId=2, name=Cameras, description=Standard Compact, Zoom Compact, Adventure Cameras, Advanced Compact and Super-Zoom, icon=fa-camera, highlighted=true}, Category{categoryId=3, name=Mobile Phones, description=Smart Phones, Camera Phones, Music Phones, 5G Phones and Basic Phones, icon=fa-mobile-alt, highlighted=true}, Category{categoryId=4, name=TV, description=LCD, LED and OLED, icon=fa-tv, highlighted=true}]
+2024-11-07T16:14:04.013+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/ finished at 2024-11-07T16:14:04.013083400
+2024-11-07T16:14:04.093+01:00 DEBUG 16440 --- [http-nio-8888-exec-6] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/ finished at 2024-11-07T16:14:04.093857300
+2024-11-07T16:14:04.155+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css started at 2024-11-07T16:14:04.155104800
+2024-11-07T16:14:04.159+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css started at 2024-11-07T16:14:04.159844300
+2024-11-07T16:14:04.163+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:14:04.163828300
+2024-11-07T16:14:04.162+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css started at 2024-11-07T16:14:04.161853100
+2024-11-07T16:14:04.167+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css started at 2024-11-07T16:14:04.167818400
+2024-11-07T16:14:04.167+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css started at 2024-11-07T16:14:04.167862800
+2024-11-07T16:14:04.171+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js started at 2024-11-07T16:14:04.171807300
+2024-11-07T16:14:04.170+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css finished at 2024-11-07T16:14:04.169816
+2024-11-07T16:14:04.171+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:14:04.171807300
+2024-11-07T16:14:04.175+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:14:04.175797900
+2024-11-07T16:14:04.176+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:14:04.176793500
+2024-11-07T16:14:04.177+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:14:04.177792500
+2024-11-07T16:14:04.177+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js started at 2024-11-07T16:14:04.177792500
+2024-11-07T16:14:04.180+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/theme-default.min.css finished at 2024-11-07T16:14:04.180784
+2024-11-07T16:14:04.181+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:14:04.181786100
+2024-11-07T16:14:04.185+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Styles.css finished at 2024-11-07T16:14:04.185361500
+2024-11-07T16:14:04.185+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/css/dataTables.bootstrap4.min.css finished at 2024-11-07T16:14:04.185768600
+2024-11-07T16:14:04.185+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/css/star-rating.min.css finished at 2024-11-07T16:14:04.185768600
+2024-11-07T16:14:04.188+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery/jquery.min.js finished at 2024-11-07T16:14:04.187840200
+2024-11-07T16:14:04.189+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js started at 2024-11-07T16:14:04.189760500
+2024-11-07T16:14:04.190+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:14:04.190756100
+2024-11-07T16:14:04.192+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js started at 2024-11-07T16:14:04.191754100
+2024-11-07T16:14:04.198+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js started at 2024-11-07T16:14:04.198735
+2024-11-07T16:14:04.196+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js started at 2024-11-07T16:14:04.196741900
+2024-11-07T16:14:04.196+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js started at 2024-11-07T16:14:04.196741900
+2024-11-07T16:14:04.197+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js finished at 2024-11-07T16:14:04.197739300
+2024-11-07T16:14:04.206+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:14:04.206713800
+2024-11-07T16:14:04.218+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery-form-validator/form-validator/jquery.form-validator.min.js finished at 2024-11-07T16:14:04.218063600
+2024-11-07T16:14:04.220+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:14:04.220676800
+2024-11-07T16:14:04.209+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js started at 2024-11-07T16:14:04.209503100
+2024-11-07T16:14:04.218+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:14:04.218681100
+2024-11-07T16:14:04.219+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:14:04.219679900
+2024-11-07T16:14:04.225+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:14:04.225663700
+2024-11-07T16:14:04.226+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js started at 2024-11-07T16:14:04.226710700
+2024-11-07T16:14:04.231+01:00 DEBUG 16440 --- [http-nio-8888-exec-3] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/jquery.dataTables.min.js finished at 2024-11-07T16:14:04.231647600
+2024-11-07T16:14:04.232+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:14:04.232645700
+2024-11-07T16:14:04.228+01:00 DEBUG 16440 --- [http-nio-8888-exec-9] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables/js/dataTables.bootstrap4.min.js finished at 2024-11-07T16:14:04.228758500
+2024-11-07T16:14:04.229+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/font-awesome/svg-with-js/js/fontawesome-all.js finished at 2024-11-07T16:14:04.229652700
+2024-11-07T16:14:04.230+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/dataTables.responsive.js finished at 2024-11-07T16:14:04.230651200
+2024-11-07T16:14:04.235+01:00 DEBUG 16440 --- [http-nio-8888-exec-1] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/datatables-responsive/js/responsive.bootstrap4.js finished at 2024-11-07T16:14:04.235636300
+2024-11-07T16:14:04.238+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:14:04.237630800
+2024-11-07T16:14:04.243+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js started at 2024-11-07T16:14:04.243615200
+2024-11-07T16:14:04.244+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js started at 2024-11-07T16:14:04.244781600
+2024-11-07T16:14:04.246+01:00 DEBUG 16440 --- [http-nio-8888-exec-2] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap-star-rating/js/star-rating.min.js finished at 2024-11-07T16:14:04.246166200
+2024-11-07T16:14:04.249+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:14:04.249598400
+2024-11-07T16:14:04.250+01:00 DEBUG 16440 --- [http-nio-8888-exec-5] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/Scripts.js finished at 2024-11-07T16:14:04.250596800
+2024-11-07T16:14:04.253+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:14:04.253645600
+2024-11-07T16:14:04.256+01:00 DEBUG 16440 --- [http-nio-8888-exec-7] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/jquery.inputmask/min/jquery.inputmask.bundle.min.js finished at 2024-11-07T16:14:04.256579
+2024-11-07T16:14:04.543+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map started at 2024-11-07T16:14:04.543812
+2024-11-07T16:14:04.548+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:14:04.548802600
+2024-11-07T16:14:04.549+01:00 DEBUG 16440 --- [http-nio-8888-exec-8] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/js/bootstrap.min.js.map finished at 2024-11-07T16:14:04.549796400
+2024-11-07T16:14:04.563+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map started at 2024-11-07T16:14:04.563761300
+2024-11-07T16:14:04.569+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:14:04.569744500
+2024-11-07T16:14:04.569+01:00 DEBUG 16440 --- [http-nio-8888-exec-4] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/webjars/bootstrap/css/bootstrap.css.map finished at 2024-11-07T16:14:04.569744500
+2024-11-07T16:14:04.574+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 started at 2024-11-07T16:14:04.574748200
+2024-11-07T16:14:04.578+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : Request URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:14:04.578331
+2024-11-07T16:14:04.579+01:00 DEBUG 16440 --- [http-nio-8888-exec-10] e.s.web.interceptors.LoggerInterceptor   : After completion URL: http://localhost:8888/fonts/raleway-v12-latin-regular.woff2 finished at 2024-11-07T16:14:04.579779400
+2024-11-07T16:14:22.787+01:00 ERROR 16440 --- [http-nio-8888-exec-6] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>] with root cause
+
+javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:109) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-07T16:14:22.801+01:00 ERROR 16440 --- [http-nio-8888-exec-6] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] threw exception
+
+javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:642) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:410) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:340) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:277) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:358) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:222) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.throwable(StandardHostValve.java:304) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2024-11-07T16:14:22.805+01:00 ERROR 16440 --- [http-nio-8888-exec-6] o.a.c.c.C.[Tomcat].[localhost]           : Exception Processing ErrorPage[errorCode=0, location=/Error]
+
+jakarta.servlet.ServletException: Request processing failed: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1019) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.8.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.servlet.resource.ResourceUrlEncodingFilter.doFilter(ResourceUrlEncodingFilter.java:66) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.0.9.jar:6.0.9]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:642) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:410) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:340) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:277) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:358) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:222) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.throwable(StandardHostValve.java:304) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:149) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) ~[tomcat-embed-core-10.1.8.jar:10.1.8]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: javax.xml.bind.UnmarshalException: elemento inesperado (URI:"", local:"java"). Los elementos esperados son <{}UserInfo>
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.handleEvent(UnmarshallingContext.java:741) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:262) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportError(Loader.java:257) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.Loader.reportUnexpectedChildElement(Loader.java:124) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext$DefaultRootLoader.childElement(UnmarshallingContext.java:1149) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext._startElement(UnmarshallingContext.java:574) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallingContext.startElement(UnmarshallingContext.java:556) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.SAXConnector.startElement(SAXConnector.java:168) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.startElement(AbstractSAXParser.java:518) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.scanStartElement(XMLNSDocumentScannerImpl.java:376) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl$NSContentDriver.scanRootElementHook(XMLNSDocumentScannerImpl.java:615) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl$FragmentContentDriver.next(XMLDocumentFragmentScannerImpl.java:3079) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl$PrologDriver.next(XMLDocumentScannerImpl.java:836) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentScannerImpl.next(XMLDocumentScannerImpl.java:605) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLNSDocumentScannerImpl.next(XMLNSDocumentScannerImpl.java:114) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.impl.XMLDocumentFragmentScannerImpl.scanDocument(XMLDocumentFragmentScannerImpl.java:542) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:889) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XML11Configuration.parse(XML11Configuration.java:825) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.XMLParser.parse(XMLParser.java:141) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.AbstractSAXParser.parse(AbstractSAXParser.java:1224) ~[na:na]
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser.parse(SAXParserImpl.java:637) ~[na:na]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal0(UnmarshallerImpl.java:258) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at com.sun.xml.bind.v2.runtime.unmarshaller.UnmarshallerImpl.unmarshal(UnmarshallerImpl.java:229) ~[jaxb-impl-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:170) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at javax.xml.bind.helpers.AbstractUnmarshallerImpl.unmarshal(AbstractUnmarshallerImpl.java:209) ~[jaxb-api-2.3.0.jar:2.3.0]
+	at es.storeapp.web.interceptors.AutoLoginInterceptor.preHandle(AutoLoginInterceptor.java:47) ~[classes/:na]
+	at org.springframework.web.servlet.HandlerExecutionChain.applyPreHandle(HandlerExecutionChain.java:146) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1076) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011) ~[spring-webmvc-6.0.9.jar:6.0.9]
+	... 39 common frames omitted
+

@@ -6,12 +6,16 @@ import es.storeapp.common.Constants;
 import es.storeapp.web.cookies.UserInfo;
 import java.beans.XMLDecoder;
 import java.io.ByteArrayInputStream;
+import java.io.InputStream;
 import java.util.Base64;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 import org.springframework.web.servlet.HandlerInterceptor;
+
+import javax.xml.bind.JAXBContext;
+import javax.xml.bind.Unmarshaller;
 
 public class AutoLoginInterceptor implements HandlerInterceptor {
 
@@ -36,8 +40,12 @@ public class AutoLoginInterceptor implements HandlerInterceptor {
                     continue;
                 }
                 Base64.Decoder decoder = Base64.getDecoder();
-                XMLDecoder xmlDecoder = new XMLDecoder(new ByteArrayInputStream(decoder.decode(cookieValue)));
-                UserInfo userInfo = (UserInfo) xmlDecoder.readObject();
+                JAXBContext jaxbContext = JAXBContext.newInstance(UserInfo.class);
+                Unmarshaller jaxbUnmarshaller = jaxbContext.createUnmarshaller();
+                UserInfo userInfo = null;
+                try (InputStream inputStream = new ByteArrayInputStream(decoder.decode(cookieValue))) {
+                    userInfo = (UserInfo) jaxbUnmarshaller.unmarshal(inputStream);
+                }
                 User user = userService.findByEmail(userInfo.getEmail());
                 if (user != null && user.getPassword().equals(userInfo.getPassword())) {
                     session.setAttribute(Constants.USER_SESSION, user);

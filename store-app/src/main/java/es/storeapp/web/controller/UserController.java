@@ -43,6 +43,10 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.SessionAttribute;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
+import javax.xml.bind.JAXBContext;
+import javax.xml.bind.JAXBException;
+import javax.xml.bind.Marshaller;
+
 @Controller
 public class UserController {
 
@@ -123,7 +127,7 @@ public class UserController {
                           HttpSession session,
                           HttpServletResponse response,
                           Locale locale, 
-                          Model model) {
+                          Model model) throws JAXBException {
         if (result.hasErrors()) {  
             errorHandlingUtils.handleInvalidFormError(result, 
                 Constants.AUTH_INVALID_USER_OR_PASSWORD_MESSAGE, model, locale);
@@ -139,9 +143,11 @@ public class UserController {
             if (loginForm.getRememberMe() != null && loginForm.getRememberMe()) {
                 Base64.Encoder encoder = Base64.getEncoder();
                 ByteArrayOutputStream buffer = new ByteArrayOutputStream();
-                try (XMLEncoder xmlEncoder = new XMLEncoder(buffer);) {
-                    xmlEncoder.writeObject(new UserInfo(user.getEmail(), user.getPassword()));
-                }
+                UserInfo userInfo = new UserInfo(user.getEmail(), user.getPassword());
+                JAXBContext jaxbContext = JAXBContext.newInstance(UserInfo.class);
+                Marshaller jaxbMarshaller = jaxbContext.createMarshaller();
+                jaxbMarshaller.setProperty(Marshaller.JAXB_FORMATTED_OUTPUT, true);
+                jaxbMarshaller.marshal(userInfo, buffer);
                 Cookie userCookie = new Cookie(Constants.PERSISTENT_USER_COOKIE,
                         new String(encoder.encode(buffer.toByteArray())));
                 userCookie.setMaxAge(604800); // 1 week
