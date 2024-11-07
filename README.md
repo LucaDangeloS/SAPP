@@ -19,7 +19,7 @@
 - Deserialización insegura. [X]
 - Redirección URL no controlada. [X]
 - Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
-- SALT fijo. []
+- SALT fijo. [X]
 - Clickjacking. [X]
 - Librerias vulnerables. []
 - Path Traversal. []
