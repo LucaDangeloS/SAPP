@@ -41,6 +41,7 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.SessionAttribute;
+import org.springframework.web.multipart.MultipartFile;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import javax.xml.bind.JAXBContext;
@@ -174,12 +175,17 @@ public class UserController {
                 Constants.REGISTRATION_INVALID_PARAMS_MESSAGE, model, locale);
             return Constants.USER_PROFILE_PAGE;
         }
-        User user;
         try {
-            user = userService.create(userProfileForm.getName(), userProfileForm.getEmail(),
-                    userProfileForm.getPassword(), userProfileForm.getAddress(),
-                    userProfileForm.getImage() != null ? userProfileForm.getImage().getOriginalFilename() : null,
-                    userProfileForm.getImage() != null ? userProfileForm.getImage().getBytes() : null);
+            MultipartFile file = userProfileForm.getImage();
+            String contentType = file.getContentType();
+            String image = null;
+            byte[] imageContents = null;
+            if (file != null && contentType.contains("jpeg")) {
+                image = file.getOriginalFilename();
+                imageContents = file.getBytes();
+            }
+            User user = userService.create(userProfileForm.getName(), userProfileForm.getEmail(),
+                    userProfileForm.getPassword(), userProfileForm.getAddress(), image, imageContents);
             if(logger.isDebugEnabled()) {
                 logger.debug(MessageFormat.format("User {0} with name {1} registered", user.getEmail(), user.getName()));
             }
@@ -207,13 +213,17 @@ public class UserController {
                 Constants.UPDATE_PROFILE_INVALID_PARAMS_MESSAGE, model, locale);
             return Constants.USER_PROFILE_PAGE;
         }
-        User updatedUser;
         try {
-            updatedUser = userService.update(user.getUserId(), userProfileForm.getName(), userProfileForm.getEmail(),
-                    userProfileForm.getAddress(),
-                    userProfileForm.getImage() != null ? userProfileForm.getImage().getOriginalFilename() : null,
-                    userProfileForm.getImage() != null ? userProfileForm.getImage().getBytes() : null);
-            
+            MultipartFile file = userProfileForm.getImage();
+            String contentType = file.getContentType();
+            String image = null;
+            byte[] imageContents = null;
+            if (file != null && contentType.contains("jpeg")) {
+                image = file.getOriginalFilename();
+                imageContents = file.getBytes();
+            }
+            User updatedUser = userService.update(user.getUserId(), userProfileForm.getName(), userProfileForm.getEmail(),
+                    userProfileForm.getAddress(), image, imageContents);
             if(logger.isDebugEnabled()) {
                 logger.debug(MessageFormat.format("User {0} with name {1} updated", 
                         updatedUser.getEmail(), updatedUser.getName()));

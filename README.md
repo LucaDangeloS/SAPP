@@ -15,7 +15,7 @@
 - Caducidad token cambiar contraseña. []
 - URL recuperar contraseña caracteres especiales. []
 - No se validan datos introducidos por el usuario en el lado del servidor. []
-- Carga de archivos sin restricciones. []
+- Carga de archivos sin restricciones. [X]
 - Deserialización insegura. [X]
 - Redirección URL no controlada. [X]
 - Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
