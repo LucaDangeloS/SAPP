@@ -123,7 +123,6 @@ public class UserController {
     @PostMapping(Constants.LOGIN_ENDPOINT)
     public String doLogin(@Valid @ModelAttribute LoginForm loginForm, 
                           BindingResult result,
-                          @RequestParam(value = Constants.NEXT_PAGE, required = false) String next,
                           HttpSession session,
                           HttpServletResponse response,
                           Locale locale, 
@@ -159,9 +158,6 @@ public class UserController {
             }
             return errorHandlingUtils.handleAuthenticationException(ex, loginForm.getEmail(), 
                     Constants.LOGIN_PAGE, model, locale);
-        }
-        if (next != null && next.trim().length() > 0) {
-            return Constants.SEND_REDIRECT + next;
         }
         return Constants.SEND_REDIRECT + Constants.ROOT_ENDPOINT;
     }

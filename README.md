@@ -17,7 +17,7 @@
 - No se validan datos introducidos por el usuario en el lado del servidor. []
 - Carga de archivos sin restricciones. []
 - Deserialización insegura. [X]
-- Redirección URL no controlada. []
+- Redirección URL no controlada. [X]
 - Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
 - SALT fijo. []
 - Clickjacking. [X]
