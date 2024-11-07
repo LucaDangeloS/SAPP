@@ -23,7 +23,7 @@
 - Clickjacking. []
 - Librerias vulnerables. []
 - Path Traversal. []
-- Mostrar trazado de error. []
+- Mostrar trazado de error. [X]
 - No verifica propietario (carrito y órdenes). []
 - Uso de HTTP. []
 - Información sensible en logs. []
