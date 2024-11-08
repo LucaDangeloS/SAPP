@@ -1,6 +1,6 @@
 ----------------------------------------------------------------
-Fri Nov 08 20:05:50 CET 2024:
-Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-0193-0d2b-1e0b-00000304c790 
+Sat Nov 09 00:31:49 CET 2024:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-0193-0e1e-a08b-00000371c508 
 on database directory C:\Users\DIEGO\Desktop\Informatica\Master\Primero\APP\Practicas\Practica1\SAPP\store-app\work\database with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@33909752 
 Loaded from file:/C:/Users/DIEGO/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
 java.vendor=Eclipse Adoptium

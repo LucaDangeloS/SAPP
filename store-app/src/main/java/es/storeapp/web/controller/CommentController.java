@@ -1,5 +1,6 @@
 package es.storeapp.web.controller;
 
+import es.storeapp.business.repositories.OrderLineRepository;
 import es.storeapp.business.entities.Comment;
 import es.storeapp.business.entities.User;
 import es.storeapp.business.exceptions.InstanceNotFoundException;
@@ -37,6 +38,9 @@ public class CommentController {
     
     @Autowired
     ErrorHandlingUtils errorHandlingUtils;
+
+    @Autowired
+    private OrderLineRepository orderLineRepository;
     
     @GetMapping(value = {Constants.COMMENT_PRODUCT_ENDPOINT})
     public String doGetCommentPage(@PathVariable() Long id, 
@@ -65,11 +69,14 @@ public class CommentController {
     @PostMapping(Constants.COMMENT_PRODUCT_ENDPOINT)
     public String doCreateComment(@SessionAttribute(Constants.USER_SESSION) User user,
                                   @Valid @ModelAttribute(Constants.COMMENT_FORM) CommentForm commentForm,
-                                  HttpSession session, 
+                                  HttpSession session,
                                   RedirectAttributes redirectAttributes,
                                   Locale locale, 
                                   Model model) {
         try {
+            if(!orderLineRepository.findIfUserBuyProduct(user.getUserId(), commentForm.getProductId())){
+                return Constants.SEND_REDIRECT + Constants.ORDERS_ENDPOINT;
+            }
             productService.comment(user, commentForm.getProductId(), commentForm.getText(), commentForm.getRating());
             String message = messageSource.getMessage(Constants.PRODUCT_COMMENT_CREATED, new Object[0], locale);
             redirectAttributes.addFlashAttribute(Constants.SUCCESS_MESSAGE, message);
