@@ -150,7 +150,7 @@ public class UserController {
                 jaxbMarshaller.marshal(userInfo, buffer);
                 Cookie userCookie = new Cookie(Constants.PERSISTENT_USER_COOKIE,
                         new String(encoder.encode(buffer.toByteArray())));
-                userCookie.setMaxAge(604800); // 1 week
+                userCookie.setMaxAge(86400); // 1 day
                 response.addCookie(userCookie);
                 String cookieHeader = String.format("%s=%s; Max-Age=%d; Path=%s; HttpOnly; Secure; SameSite=Strict",
                         userCookie.getName(),
