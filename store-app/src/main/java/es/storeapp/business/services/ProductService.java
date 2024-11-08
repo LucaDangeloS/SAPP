@@ -75,7 +75,7 @@ public class ProductService {
         try {
             Product product = productRepository.findById(productId);
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("Searching if the user {0} has commented the product {1}", 
+                logger.debug(MessageFormat.format("Searching if the user has commented the product",
                     user.getEmail(), product.getName()));
             }
             return rateRepository.findByUserAndProduct(user.getUserId(), productId);
@@ -91,7 +91,7 @@ public class ProductService {
         try {
             Comment comment = rateRepository.findByUserAndProduct(user.getUserId(), product.getProductId());
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("{0} has modified his comment of the product {1}", 
+                logger.debug(MessageFormat.format("Has modified his comment of the product",
                     user.getName(), product.getName()));
             }
             product.setTotalScore(product.getTotalScore() - comment.getRating() + rating);
@@ -102,7 +102,7 @@ public class ProductService {
             return rateRepository.update(comment);
         } catch (EmptyResultDataAccessException e) {
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("{0} created a comment of the product {1}", 
+                logger.debug(MessageFormat.format("Created a comment of the product",
                     user.getName(), product.getName()));
             }
             Comment comment = new Comment();

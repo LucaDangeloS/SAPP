@@ -25,7 +25,7 @@
 - No verifica propietario (carrito y órdenes). []
 - No se verifica que compró el producto para hacer rate. []
 - Uso de HTTP. []
-- Información sensible en logs. []
+- Información sensible en logs. [X]
 
 
 

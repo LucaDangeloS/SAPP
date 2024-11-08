@@ -106,7 +106,7 @@ public class OrderController {
             orderForm.setName(orderName);
         }
         if(logger.isDebugEnabled()) {
-            logger.debug(MessageFormat.format("Go to complete order page {0}", orderForm.getName()));
+            logger.debug(MessageFormat.format("Go to complete order page", orderForm.getName()));
         }
         model.addAttribute(Constants.ORDER_FORM, orderForm);
         model.addAttribute(Constants.PRODUCTS, products);

@@ -104,7 +104,7 @@ public class OrderService {
     public List<Order> findByUserById(Long userId) throws InstanceNotFoundException {
         User user = userRepository.findById(userId);
         if(logger.isDebugEnabled()) {
-            logger.debug(MessageFormat.format("Searching the orders of the user {0}", user.getEmail()));
+            logger.debug(MessageFormat.format("Searching the orders of the user", user.getEmail()));
         }
         return orderRepository.findByUserId(userId);
     }
@@ -118,7 +118,7 @@ public class OrderService {
     public boolean findIfUserBuyProduct(Long userId, Long productId) throws InstanceNotFoundException {
         User user = userRepository.findById(userId);
         if(logger.isDebugEnabled()) {
-            logger.debug(MessageFormat.format("Checking if user {0} buy the product {1}", 
+            logger.debug(MessageFormat.format("Checking if user buy the product",
                 user.getEmail(), productId));
         }
         return orderLineRepository.findIfUserBuyProduct(userId, productId);

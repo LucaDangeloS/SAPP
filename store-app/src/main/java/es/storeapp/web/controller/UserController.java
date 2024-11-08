@@ -138,7 +138,7 @@ public class UserController {
             user = userService.login(loginForm.getEmail(), loginForm.getPassword());
             session.setAttribute(Constants.USER_SESSION, user);
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("User {0} logged in", user.getEmail()));
+                logger.debug(MessageFormat.format("User logged in", user.getEmail()));
             }
             if (loginForm.getRememberMe() != null && loginForm.getRememberMe()) {
                 Base64.Encoder encoder = Base64.getEncoder();
