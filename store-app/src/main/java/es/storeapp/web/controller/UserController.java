@@ -152,6 +152,12 @@ public class UserController {
                         new String(encoder.encode(buffer.toByteArray())));
                 userCookie.setMaxAge(604800); // 1 week
                 response.addCookie(userCookie);
+                String cookieHeader = String.format("%s=%s; Max-Age=%d; Path=%s; HttpOnly; Secure; SameSite=Strict",
+                        userCookie.getName(),
+                        userCookie.getValue(),
+                        userCookie.getMaxAge(),
+                        userCookie.getPath());
+                response.setHeader("Set-Cookie", cookieHeader);
             }
         } catch (AuthenticationException ex) {
             if(logger.isDebugEnabled()) {

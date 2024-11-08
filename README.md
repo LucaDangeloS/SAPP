@@ -7,7 +7,7 @@
 - Cookie persistente funcional después de cerrar sesión. []
 - Cookie en la URL. [X]
 - CSRF. [X]
-- Cookies sin HttpOnly, Secure y SameSite. []
+- Cookies sin atributos seguros (HttpOnly, Secure y SameSite). [X]
 - Tiempo excesivo de duración de la cookie persistente. []
 - Secuestro de la sesión. []
 - Seguridad baja a la hora de cambiar contraseña en caso de olvidar. []
