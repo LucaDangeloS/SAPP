@@ -1,9 +1,18 @@
 package es.storeapp.web.forms;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.Max;
+import jakarta.validation.constraints.Min;
 
 public class CommentForm {
     
     private Long productId;
+    @NotBlank
+    @Size(max = 255)
     private String text;
+
+    @Max(5)
+    @Min(1)
     private Integer rating;
 
     public String getText() {

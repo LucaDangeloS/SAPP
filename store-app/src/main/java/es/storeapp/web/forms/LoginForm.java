@@ -1,16 +1,18 @@
 package es.storeapp.web.forms;
 
-import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.Email;
 
 public class LoginForm {
     
-    @NotNull
+    @NotBlank
+    @Email
     @Size(min=1)
     private String email;
     
-    @NotNull
-    @Size(min=1)
+    @NotBlank
+    @Size(min=4)
     private String password;
 
     private Boolean rememberMe;

@@ -1,9 +1,13 @@
 package es.storeapp.web.forms;
 
+import jakarta.validation.constraints.Size;
+
 public class OrderForm {
     
     private String name;
     private int price;
+
+    @Size(max = 255)
     private String address;
     private Boolean payNow;
     

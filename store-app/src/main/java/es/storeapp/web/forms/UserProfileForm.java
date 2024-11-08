@@ -1,5 +1,7 @@
 package es.storeapp.web.forms;
 
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import org.springframework.web.multipart.MultipartFile;
@@ -11,11 +13,14 @@ public class UserProfileForm {
     private String name;
     
     @NotNull
+    @Email
     private String email;
-    
+
+    @Size(min = 4)
     private String password;
     
     @NotNull
+    @Size(max = 255)
     private String address;
     
     private MultipartFile image;

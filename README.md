@@ -12,7 +12,7 @@
 - Seguridad baja a la hora de cambiar contraseña en caso de olvidar. []
 - Caducidad token cambiar contraseña. []
 - URL recuperar contraseña caracteres especiales. []
-- No se validan datos introducidos por el usuario en el lado del servidor. []
+- No se validan datos introducidos por el usuario en el lado del servidor. [X]
 - Carga de archivos sin restricciones. [X]
 - Deserialización insegura. [X]
 - Redirección URL no controlada. [X]
@@ -23,6 +23,7 @@
 - Path Traversal. []
 - Mostrar trazado de error. [X]
 - No verifica propietario (carrito y órdenes). []
+- No se verifica que compró el producto para hacer rate. []
 - Uso de HTTP. []
 - Información sensible en logs. []
 
