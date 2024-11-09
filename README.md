@@ -11,7 +11,7 @@
 - Tiempo excesivo de duración de la cookie persistente. [X]
 - Seguridad baja a la hora de cambiar contraseña en caso de olvidar. []
 - Caducidad token cambiar contraseña. []
-- URL recuperar contraseña caracteres especiales. []
+- URL recuperar contraseña caracteres especiales. [X]
 - No se validan datos introducidos por el usuario en el lado del servidor. [X]
 - Carga de archivos sin restricciones. [X]
 - Deserialización insegura. [X]

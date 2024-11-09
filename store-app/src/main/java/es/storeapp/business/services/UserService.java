@@ -28,7 +28,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.MessageSource;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
 @Service
 public class UserService {
 
@@ -101,8 +102,9 @@ public class UserService {
                     new Object[]{user.getName()}, locale));
 
             String link = url + Constants.PARAMS
-                    + Constants.TOKEN_PARAM + Constants.PARAM_VALUE + token + Constants.NEW_PARAM_VALUE
-                    + Constants.EMAIL_PARAM + Constants.PARAM_VALUE + email;
+                    + Constants.TOKEN_PARAM + Constants.PARAM_VALUE + URLEncoder.encode(token, StandardCharsets.UTF_8)
+                    + Constants.NEW_PARAM_VALUE
+                    + Constants.EMAIL_PARAM + Constants.PARAM_VALUE + URLEncoder.encode(email, StandardCharsets.UTF_8);
 
             htmlEmail.setHtmlMsg(messageSource.getMessage(Constants.MAIL_TEMPLATE_MESSAGE,
                     new Object[]{user.getName(), link}, locale));
