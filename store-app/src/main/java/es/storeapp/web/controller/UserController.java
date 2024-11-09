@@ -273,6 +273,7 @@ public class UserController {
             return errorHandlingUtils.handleAuthenticationException(ex, user.getEmail(), 
                     Constants.PASSWORD_PAGE, model, locale);
         }
+        session.invalidate();
         return Constants.SEND_REDIRECT + Constants.ROOT_ENDPOINT;
     }
 

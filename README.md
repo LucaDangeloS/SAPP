@@ -16,7 +16,7 @@
 - Carga de archivos sin restricciones. [X]
 - Deserialización insegura. [X]
 - Redirección URL no controlada. [X]
-- Al cambiar la contraseña se puede seguir usando la cookie de sesión. []
+- Al cambiar la contraseña se puede seguir usando la cookie de sesión. [X]
 - SALT fijo. [X]
 - Clickjacking. [X]
 - Librerias vulnerables. []
