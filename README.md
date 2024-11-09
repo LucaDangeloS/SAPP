@@ -24,7 +24,7 @@
 - Mostrar trazado de error. [X]
 - No verifica propietario (carrito y órdenes). []
 - No se verifica que compró el producto para hacer comentario. [X]
-- Uso de HTTP. []
+- Uso de HTTP. [X]
 - Información sensible en logs. [X]
 
 
