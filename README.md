@@ -26,6 +26,7 @@
 - No se verifica que compró el producto para hacer comentario. [X]
 - Uso de HTTP. [X]
 - Información sensible en logs. [X]
+- Permitir apagar el servidor. [X]
 
 
 
