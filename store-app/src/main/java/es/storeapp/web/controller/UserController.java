@@ -161,7 +161,7 @@ public class UserController {
             }
         } catch (AuthenticationException ex) {
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("User {0} not logged in ", loginForm.getEmail()));
+                logger.debug(MessageFormat.format("User not logged in ", loginForm.getEmail()));
             }
             return errorHandlingUtils.handleAuthenticationException(ex, loginForm.getEmail(), 
                     Constants.LOGIN_PAGE, model, locale);
@@ -193,7 +193,7 @@ public class UserController {
             User user = userService.create(userProfileForm.getName(), userProfileForm.getEmail(),
                     userProfileForm.getPassword(), userProfileForm.getAddress(), image, imageContents);
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("User {0} with name {1} registered", user.getEmail(), user.getName()));
+                logger.debug(MessageFormat.format("User registered", user.getEmail(), user.getName()));
             }
             session.setAttribute(Constants.USER_SESSION, user);
             redirectAttributes.addFlashAttribute(Constants.SUCCESS_MESSAGE, messageSource.getMessage(
@@ -231,7 +231,7 @@ public class UserController {
             User updatedUser = userService.update(user.getUserId(), userProfileForm.getName(), userProfileForm.getEmail(),
                     userProfileForm.getAddress(), image, imageContents);
             if(logger.isDebugEnabled()) {
-                logger.debug(MessageFormat.format("User {0} with name {1} updated", 
+                logger.debug(MessageFormat.format("User updated",
                         updatedUser.getEmail(), updatedUser.getName()));
             }
             
