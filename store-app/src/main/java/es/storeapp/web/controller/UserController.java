@@ -4,6 +4,7 @@ import es.storeapp.business.entities.User;
 import es.storeapp.business.exceptions.AuthenticationException;
 import es.storeapp.business.exceptions.DuplicatedResourceException;
 import es.storeapp.business.exceptions.InstanceNotFoundException;
+import es.storeapp.business.exceptions.InputValidationException;
 import es.storeapp.business.exceptions.ServiceException;
 import es.storeapp.business.services.UserService;
 import es.storeapp.common.Constants;
@@ -13,9 +14,10 @@ import es.storeapp.web.forms.LoginForm;
 import es.storeapp.web.forms.ChangePasswordForm;
 import es.storeapp.web.forms.ResetPasswordForm;
 import es.storeapp.web.forms.UserProfileForm;
-import java.beans.XMLEncoder;
+
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
+import java.io.InputStream;
 import java.text.MessageFormat;
 import java.util.Base64;
 import java.util.Locale;
@@ -24,11 +26,14 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;
+import org.apache.tika.Tika;
+import org.apache.tika.detect.Detector;
+import org.apache.tika.io.FilenameUtils;
+import org.apache.tika.metadata.Metadata;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.MessageSource;
-import org.springframework.context.NoSuchMessageException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
@@ -169,6 +174,31 @@ public class UserController {
         return Constants.SEND_REDIRECT + Constants.ROOT_ENDPOINT;
     }
 
+    private String sanitizeFilename(String filename) throws InputValidationException {
+        String sanitizedFilename;
+
+        if (filename == null) {
+            throw new InputValidationException("Invalid values detected in the registration form");
+        }
+        sanitizedFilename = FilenameUtils.getName(filename);
+        sanitizedFilename = sanitizedFilename.replaceAll("[^a-zA-Z0-9.\\-_]", "");
+
+        return sanitizedFilename;
+    }
+
+    private String detectRealContentType(MultipartFile file) {
+        try {
+            Tika tika = new Tika();
+            String detectedType = tika.detect(file.getInputStream());
+            if (detectedType.equals(file.getContentType())) {
+                return detectedType;
+            }
+            return null;
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     @PostMapping(Constants.REGISTRATION_ENDPOINT)
     public String doRegister(@Valid @ModelAttribute(Constants.USER_PROFILE_FORM) UserProfileForm userProfileForm,
                              BindingResult result,
@@ -183,13 +213,15 @@ public class UserController {
         }
         try {
             MultipartFile file = userProfileForm.getImage();
-            String contentType = file.getContentType();
+            String contentType = detectRealContentType(file);
             String image = null;
             byte[] imageContents = null;
-            if (file != null && contentType.contains("jpeg")) {
-                image = file.getOriginalFilename();
+
+            if (contentType != null && contentType.matches("image/(jpeg|png|jpg)")) {
+                image = sanitizeFilename(file.getOriginalFilename());
                 imageContents = file.getBytes();
             }
+
             User user = userService.create(userProfileForm.getName(), userProfileForm.getEmail(),
                     userProfileForm.getPassword(), userProfileForm.getAddress(), image, imageContents);
             if(logger.isDebugEnabled()) {
@@ -221,12 +253,15 @@ public class UserController {
         }
         try {
             MultipartFile file = userProfileForm.getImage();
-            String contentType = file.getContentType();
+            String contentType = detectRealContentType(file);
             String image = null;
             byte[] imageContents = null;
-            if (file != null && contentType.contains("jpeg")) {
-                image = file.getOriginalFilename();
+
+            if (contentType != null && contentType.matches("image/(jpeg|png|jpg)")) {
+                image = sanitizeFilename(file.getOriginalFilename());
                 imageContents = file.getBytes();
+            } else if (file.getSize() != 0) {
+                throw new InputValidationException("Invalid values detected in the registration form");
             }
             User updatedUser = userService.update(user.getUserId(), userProfileForm.getName(), userProfileForm.getEmail(),
                     userProfileForm.getAddress(), image, imageContents);

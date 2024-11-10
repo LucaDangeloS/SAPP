@@ -2,10 +2,10 @@
 
 ### Vulnerabilidades arregladas:
 - [ ] Librerias vulnerables.
-- [ ] Path Traversal.
 - [ ] ~~Seguridad baja a la hora de cambiar contraseña en caso de olvidar.~~
 - [ ] ~~Caducidad token cambiar contraseña.~~
 - [ ] ~~Cookie persistente funcional después de cerrar sesión.~~
+- [X] Path Traversal.
 - [X] No verifica propietario (carrito y órdenes).
 - [X] SQL Injection
 - [X] JavaScript Injection
