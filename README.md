@@ -1,12 +1,12 @@
 # SAPP
 
 ### Vulnerabilidades arregladas:
-- [ ] Seguridad baja a la hora de cambiar contraseña en caso de olvidar.
-- [ ] Caducidad token cambiar contraseña.
-- [ ] Cookie persistente funcional después de cerrar sesión.
 - [ ] Librerias vulnerables.
 - [ ] Path Traversal.
-- [ ] No verifica propietario (carrito y órdenes).
+- [ ] ~~Seguridad baja a la hora de cambiar contraseña en caso de olvidar.~~
+- [ ] ~~Caducidad token cambiar contraseña.~~
+- [ ] ~~Cookie persistente funcional después de cerrar sesión.~~
+- [X] No verifica propietario (carrito y órdenes).
 - [X] SQL Injection
 - [X] JavaScript Injection
 - [X] Exposición de información sensible en mensajes de error.

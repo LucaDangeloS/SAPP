@@ -13,10 +13,8 @@ import es.storeapp.web.forms.OrderForm;
 import es.storeapp.web.forms.PaymentForm;
 import es.storeapp.web.session.ShoppingCart;
 import java.text.MessageFormat;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
-import java.util.Locale;
+import java.util.*;
+
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;
 import org.slf4j.Logger;
@@ -65,6 +63,11 @@ public class OrderController {
                                  Model model, 
                                  Locale locale) {
         try {
+            Order order;
+            order = orderService.findById(id);
+            if (!user.getUserId().equals(order.getUser().getUserId())) {
+                return Constants.SEND_REDIRECT + Constants.ORDERS_ENDPOINT;
+            }
             model.addAttribute(Constants.ORDER, orderService.findById(id));
         } catch (InstanceNotFoundException ex) {
             return errorHandlingUtils.handleInstanceNotFoundException(ex, model, locale);
@@ -78,7 +81,12 @@ public class OrderController {
                                    Model model, 
                                    Locale locale) {
         try {
-            model.addAttribute(Constants.ORDER, orderService.findById(id));
+            Order order;
+            order = orderService.findById(id);
+            if (!user.getUserId().equals(order.getUser().getUserId())) {
+                return Constants.SEND_REDIRECT + Constants.ORDERS_ENDPOINT;
+            }
+            model.addAttribute(Constants.ORDER, order);
         } catch (InstanceNotFoundException ex) {
             return errorHandlingUtils.handleInstanceNotFoundException(ex, model, locale);
         }
@@ -158,6 +166,10 @@ public class OrderController {
         }
         Order order;
         try {
+            order = orderService.findById(id);
+            if (!user.getUserId().equals(order.getUser().getUserId())) {
+                return Constants.SEND_REDIRECT + Constants.ORDERS_ENDPOINT;
+            }
             if(paymentForm.getDefaultCreditCard() != null && paymentForm.getDefaultCreditCard()) {
                 CreditCard card = user.getCard();
                 order = orderService.pay(user, id, card.getCard(), card.getCvv(), card.getExpirationMonth(),
@@ -186,7 +198,10 @@ public class OrderController {
                                 Model model) throws InvalidStateException {
         Order order;
         try {
-            order = orderService.cancel(user, id);
+            order = orderService.findById(id);
+            if (!user.getUserId().equals(order.getUser().getUserId())) {
+                return Constants.SEND_REDIRECT + Constants.ORDERS_ENDPOINT;
+            }
         } catch (InstanceNotFoundException ex) {
             return errorHandlingUtils.handleInstanceNotFoundException(ex, model, locale);
         }
