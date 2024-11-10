@@ -10,11 +10,13 @@ public class CSPInterceptor implements HandlerInterceptor {
     public boolean preHandle(HttpServletRequest request, HttpServletResponse response, Object handler)
         throws Exception {
         response.setHeader("Content-Security-Policy", 
-            "default-src * 'self'; " +
-            "img-src * 'self' data:; " +
-            "script-src  * 'self' 'unsafe-eval' 'unsafe-inline'; " +
+            "default-src 'self';" +
+            "img-src 'self' data: blob:;" +
+            "script-src 'self' 'unsafe-inline';" +
             "frame-ancestors 'none';" +
-            "style-src   * 'self' 'unsafe-inline';");
+            "object-src 'none';" +
+            "style-src 'self' 'unsafe-inline';" +
+            "form-action 'self';");
         return true;
     }
     
