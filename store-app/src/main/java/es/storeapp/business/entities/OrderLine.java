@@ -68,7 +68,7 @@ public class OrderLine implements Serializable {
 
     @Override
     public String toString() {
-        return MessageFormat.format("OrderLine{orderLineId={0}, price={1}, product={2}, order={3}}", 
+        return MessageFormat.format("OrderLine'{'orderLineId={0}, price={1}, product={2}, order={3}}",
             orderLineId, price, product, order);
     }
    

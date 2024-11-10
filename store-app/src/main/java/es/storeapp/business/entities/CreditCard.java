@@ -49,7 +49,7 @@ public class CreditCard implements Serializable {
 
     @Override
     public String toString() {
-        return MessageFormat.format("CreditCard{card={0}, cvv={1}, expirationMonth={2}, expirationYear={3}}", 
+        return MessageFormat.format("CreditCard'{'card={0}, cvv={1}, expirationMonth={2}, expirationYear={3}}",
             card, cvv, expirationMonth, expirationYear);
     }
     
