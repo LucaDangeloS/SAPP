@@ -45,6 +45,8 @@ public class AutoLoginInterceptor implements HandlerInterceptor {
                 UserInfo userInfo = null;
                 try (InputStream inputStream = new ByteArrayInputStream(decoder.decode(cookieValue))) {
                     userInfo = (UserInfo) jaxbUnmarshaller.unmarshal(inputStream);
+                } catch (IllegalArgumentException e) {
+                    continue;
                 }
                 User user = userService.findByEmail(userInfo.getEmail());
                 if (user != null && user.getPassword().equals(userInfo.getPassword())) {
