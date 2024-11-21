@@ -63,7 +63,17 @@ public class WebSecurityConfig {
                 .requestMatchers(HttpMethod.GET,  "/swagger-ui.html").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/swagger-ui/*").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/v3/api-docs/**").permitAll()
-                .anyRequest().permitAll());
+                .requestMatchers(HttpMethod.GET,  "/v3/api-docs/**").permitAll()
+                .requestMatchers(HttpMethod.GET,  "/dashboard").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/webjars/**").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/react-libs/**").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/application/**").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/css/**").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/css/**").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/api/projects").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/api/tasks").permitAll()
+                    .requestMatchers(HttpMethod.GET,  "/javascript-libs/**").permitAll()
+                .anyRequest().denyAll());
 
         return http.build();
 
