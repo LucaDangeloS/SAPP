@@ -62,15 +62,41 @@ public class WebSecurityConfig {
             .authorizeHttpRequests((authorize) -> authorize
                 .requestMatchers(HttpMethod.GET,  "/swagger-ui.html").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/swagger-ui/*").permitAll()
+                .requestMatchers(HttpMethod.GET,  "/swagger-ui/**").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/v3/api-docs/**").permitAll()
+
                 .requestMatchers(HttpMethod.GET,  "/dashboard").permitAll()
+                .requestMatchers(HttpMethod.GET,  "/dashboard/**").permitAll()
+                .requestMatchers(HttpMethod.POST,  "/api/login").permitAll()
+
                 .requestMatchers(HttpMethod.GET,  "/webjars/**").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/react-libs/**").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/application/**").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/css/**").permitAll()
-                .requestMatchers(HttpMethod.GET,  "/api/projects").permitAll()
-                .requestMatchers(HttpMethod.GET,  "/api/tasks").permitAll()
                 .requestMatchers(HttpMethod.GET,  "/javascript-libs/**").permitAll()
+
+                .requestMatchers(HttpMethod.GET,  "/api/projects").permitAll()
+                .requestMatchers(HttpMethod.POST,  "/api/projects").hasRole("ADMIN")
+
+                .requestMatchers(HttpMethod.GET,  "/api/projects/**").permitAll()
+                .requestMatchers(HttpMethod.PUT,  "/api/projects/*").hasRole("ADMIN")
+                .requestMatchers(HttpMethod.DELETE,  "/api/projects/*").hasRole("ADMIN")
+
+                .requestMatchers(HttpMethod.GET,  "/api/tasks").permitAll()
+                .requestMatchers(HttpMethod.POST,  "/api/tasks").hasRole("ADMIN")
+
+                .requestMatchers(HttpMethod.GET,  "/api/tasks/*").permitAll()
+                .requestMatchers(HttpMethod.PUT,  "/api/tasks/*").hasRole("ADMIN")
+                .requestMatchers(HttpMethod.DELETE,  "/api/tasks/*").hasRole("ADMIN")
+
+                .requestMatchers(HttpMethod.GET,  "/api/users").hasRole("ADMIN")
+
+                .requestMatchers(HttpMethod.POST,  "/api/comments").hasRole("USER")
+                .requestMatchers(HttpMethod.GET,  "/api/comments/*").permitAll()
+
+                .requestMatchers(HttpMethod.POST,  "/api/tasks/*/changeState").hasRole("ADMIN")
+                .requestMatchers(HttpMethod.POST,  "/api/tasks/*/changeResolution").hasRole("USER")
+                .requestMatchers(HttpMethod.POST,  "/api/tasks/*/changeProgress").hasRole("USER")
                 .anyRequest().denyAll());
 
         return http.build();
