@@ -6,6 +6,7 @@ import com.tasks.business.entities.*;
 import com.tasks.business.exceptions.DuplicatedResourceException;
 import com.tasks.business.exceptions.InalidStateException;
 import com.tasks.business.exceptions.InstanceNotFoundException;
+import com.tasks.business.exceptions.PermissionException;
 import com.tasks.rest.dto.CommentDto;
 import com.tasks.rest.dto.TaskDto;
 import java.net.URI;
@@ -68,12 +69,15 @@ public class TaskController {
         @ApiResponse(responseCode = "201", description = "Successfully created the task",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = Task.class))}),
         @ApiResponse(responseCode = "404", description = "Project does not exist or there is a task with the same name",
-            content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))})
+            content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
+                content = {@Content(mediaType = "application/json",
+                        schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks", method = RequestMethod.POST)
-    public ResponseEntity<?> doCreateTask(@RequestBody TaskDto task) 
-            throws DuplicatedResourceException, InstanceNotFoundException {
-        Task newTask = tasksService.create(task.getName(), task.getDescription(),
+    public ResponseEntity<?> doCreateTask(Principal principal, @RequestBody TaskDto task)
+            throws DuplicatedResourceException, InstanceNotFoundException, PermissionException {
+        Task newTask = tasksService.create(principal.getName(), task.getName(), task.getDescription(),
                 task.getType(), task.getOwner(), task.getProject());
         URI location = ServletUriComponentsBuilder.fromCurrentRequest()
                 .path("/{id}").buildAndExpand(newTask.getTaskId()).toUri();
@@ -87,12 +91,15 @@ public class TaskController {
                 schema = @Schema(implementation = Task.class))}),
         @ApiResponse(responseCode = "404", description = "The task or project does not exist or there is a task with the same name or the task is closed",
             content = {@Content(mediaType = "application/json",
+                schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
+            content = {@Content(mediaType = "application/json",
                 schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks/{id}", method = RequestMethod.PUT)
-    public ResponseEntity<?> doUpdateTask(@PathVariable("id") Long id, @RequestBody TaskDto task) 
-        throws InstanceNotFoundException, InalidStateException, DuplicatedResourceException {        
-        Task updatedTask = tasksService.update(id, task.getName(), task.getDescription(),
+    public ResponseEntity<?> doUpdateTask(Principal principal, @PathVariable("id") Long id, @RequestBody TaskDto task)
+        throws InstanceNotFoundException, InalidStateException, DuplicatedResourceException, PermissionException {
+        Task updatedTask = tasksService.update(principal.getName(), id, task.getName(), task.getDescription(),
             task.getType(), task.getOwner(), task.getProject());
         return ResponseEntity.ok(updatedTask);
     }
@@ -102,11 +109,14 @@ public class TaskController {
         @ApiResponse(responseCode = "204", description = "Successfully removed the task"),
         @ApiResponse(responseCode = "404", description = "The task does not exist",
             content = {@Content(mediaType = "application/json",
+                schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
+            content = {@Content(mediaType = "application/json",
                 schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks/{id}", method = RequestMethod.DELETE)
-    public ResponseEntity<?> doRemoveTaskById(@PathVariable("id") Long id) throws InstanceNotFoundException {
-        tasksService.removeById(id);
+    public ResponseEntity<?> doRemoveTaskById(Principal principal, @PathVariable("id") Long id) throws InstanceNotFoundException, PermissionException {
+        tasksService.removeById(principal.getName(), id);
         return new ResponseEntity<>(HttpStatus.NO_CONTENT);
     }
 
@@ -115,13 +125,15 @@ public class TaskController {
         @ApiResponse(responseCode = "200", description = "Successfully changed the task state",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = Task.class))}),
         @ApiResponse(responseCode = "404", description = "The task does not exist",
+            content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks/{id}/changeState", method = RequestMethod.POST)
-    public ResponseEntity<?> doChangeTaskState(@PathVariable("id") Long id,
+    public ResponseEntity<?> doChangeTaskState(Principal principal, @PathVariable("id") Long id,
                                          @RequestBody(required = true) TextNode state) 
-        throws InstanceNotFoundException {        
-        Task task = tasksService.changeState(id, TaskState.valueOf(state.asText()));
+        throws InstanceNotFoundException, PermissionException {
+        Task task = tasksService.changeState(principal.getName(), id, TaskState.valueOf(state.asText()));
         return ResponseEntity.ok(task);
     }
 
@@ -130,13 +142,15 @@ public class TaskController {
         @ApiResponse(responseCode = "200", description = "Successfully changed the task resolution",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = Task.class))}),
         @ApiResponse(responseCode = "404", description = "The task does not exist or is closed",
+            content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks/{id}/changeResolution", method = RequestMethod.POST)
-    public ResponseEntity<?> doChangeTaskResolution(@PathVariable("id") Long id,
-                                                    @RequestBody(required = true) TextNode resolution) 
-        throws InstanceNotFoundException, InalidStateException {        
-        Task task = tasksService.changeResolution(id, TaskResolution.valueOf(resolution.asText()));
+    public ResponseEntity<?> doChangeTaskResolution(Principal principal, @PathVariable("id") Long id,
+                                                    @RequestBody(required = true) TextNode resolution)
+            throws InstanceNotFoundException, InalidStateException, PermissionException {
+        Task task = tasksService.changeResolution(principal.getName(), id, TaskResolution.valueOf(resolution.asText()));
         return ResponseEntity.ok(task);
     }
 
@@ -145,13 +159,15 @@ public class TaskController {
         @ApiResponse(responseCode = "200", description = "Successfully changed the task progress",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = Task.class))}),
         @ApiResponse(responseCode = "404", description = "The task does not exist, is closed or is not in progress",
+            content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
             content = {@Content(mediaType = "application/json", schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/tasks/{id}/changeProgress", method = RequestMethod.POST)
-    public ResponseEntity<?> doChangeTaskProgress(@PathVariable("id") Long id,
-                                                  @RequestBody(required = true) TextNode progress) 
-        throws InstanceNotFoundException, InalidStateException {        
-        Task task = tasksService.changeProgress(id, (byte) progress.asInt());
+    public ResponseEntity<?> doChangeTaskProgress(Principal principal, @PathVariable("id") Long id,
+                                                  @RequestBody(required = true) TextNode progress)
+            throws InstanceNotFoundException, InalidStateException, PermissionException {
+        Task task = tasksService.changeProgress(principal.getName(), id, (byte) progress.asInt());
         return ResponseEntity.ok(task);
     }
 

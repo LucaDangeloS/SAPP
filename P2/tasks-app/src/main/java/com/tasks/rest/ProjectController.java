@@ -6,6 +6,7 @@ import com.tasks.business.entities.Project;
 import com.tasks.business.entities.Task;
 import com.tasks.business.exceptions.DuplicatedResourceException;
 import com.tasks.business.exceptions.InstanceNotFoundException;
+import com.tasks.business.exceptions.PermissionException;
 import com.tasks.rest.dto.ProjectDto;
 import com.tasks.rest.json.ErrorDetailsResponse;
 import io.swagger.v3.oas.annotations.Operation;
@@ -82,12 +83,15 @@ public class ProjectController {
                 schema = @Schema(implementation = Project.class))}),
         @ApiResponse(responseCode = "404", description = "The project does not exist or there is one with the same name",
             content = {@Content(mediaType = "application/json",
-                schema = @Schema(implementation = ErrorDetailsResponse.class))})
+                schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
+                content = {@Content(mediaType = "application/json",
+                        schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/projects/{id}", method = RequestMethod.PUT)
-    public ResponseEntity<?> doUpdateProject(@PathVariable("id") Long id, @RequestBody ProjectDto project) 
-        throws InstanceNotFoundException, DuplicatedResourceException {        
-        Project updatedProject = projectService.update(id, project.getName(), project.getDescription());
+    public ResponseEntity<?> doUpdateProject(Principal principal, @PathVariable("id") Long id, @RequestBody ProjectDto project)
+            throws InstanceNotFoundException, DuplicatedResourceException, PermissionException {
+        Project updatedProject = projectService.update(id, principal.getName(), project.getName(), project.getDescription());
         return ResponseEntity.ok(updatedProject);
     }
 
@@ -96,11 +100,14 @@ public class ProjectController {
         @ApiResponse(responseCode = "204", description = "Successfully removed the project"),
         @ApiResponse(responseCode = "404", description = "The project does not exist",
             content = {@Content(mediaType = "application/json",
+                schema = @Schema(implementation = ErrorDetailsResponse.class))}),
+        @ApiResponse(responseCode = "403", description = "Not allowed",
+            content = {@Content(mediaType = "application/json",
                 schema = @Schema(implementation = ErrorDetailsResponse.class))})
     })
     @RequestMapping(value = "/projects/{id}", method = RequestMethod.DELETE)
-    public ResponseEntity<?> doRemoveProjectById(@PathVariable("id") Long id) throws InstanceNotFoundException {
-        projectService.removeById(id);
+    public ResponseEntity<?> doRemoveProjectById(Principal principal, @PathVariable("id") Long id) throws InstanceNotFoundException, PermissionException {
+        projectService.removeById(principal.getName(), id);
         return new ResponseEntity<>(HttpStatus.NO_CONTENT);
     }
     

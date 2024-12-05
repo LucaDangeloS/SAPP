@@ -10,6 +10,7 @@ import com.tasks.business.entities.User;
 import com.tasks.business.exceptions.DuplicatedResourceException;
 import com.tasks.business.exceptions.InalidStateException;
 import com.tasks.business.exceptions.InstanceNotFoundException;
+import com.tasks.business.exceptions.PermissionException;
 import com.tasks.business.repository.CommentsRepository;
 import com.tasks.business.repository.ProjectsRepository;
 import com.tasks.business.repository.TasksRepository;
@@ -38,8 +39,8 @@ public class TasksService {
     private ProjectsRepository projectsRepository;
     
     @Transactional
-    public Task create(String name, String description, String type, String username, Long projectId) 
-            throws DuplicatedResourceException, InstanceNotFoundException {
+    public Task create(String adminUsername, String name, String description, String type, String username, Long projectId)
+            throws DuplicatedResourceException, InstanceNotFoundException, PermissionException {
         Optional<User> user = userRepository.findById(username);
         if(!user.isPresent()) {
             throw new UsernameNotFoundException(MessageFormat.format("User {0} does not exist", username));
@@ -48,6 +49,10 @@ public class TasksService {
         if(!project.isPresent()) {
             throw new InstanceNotFoundException(projectId, "Project", 
                     MessageFormat.format("Project {0} does not exist", projectId));
+        }
+        // Solo el administrador del proyecto puede crear tareas
+        if (!project.get().getAdmin().getUsername().equals(adminUsername)) {
+            throw new PermissionException();
         }
         if(tasksRepository.findByName(name) != null) {
             throw new DuplicatedResourceException("Task", name, 
@@ -72,8 +77,8 @@ public class TasksService {
     }
     
     @Transactional
-    public Task update(Long id, String name, String description, String type, String username, Long projectId) 
-        throws InstanceNotFoundException, InalidStateException, DuplicatedResourceException {
+    public Task update(String adminUsername, Long id, String name, String description, String type, String username, Long projectId)
+            throws InstanceNotFoundException, InalidStateException, DuplicatedResourceException, PermissionException {
         Optional<User> user = userRepository.findById(username);
         if(!user.isPresent()) {
             throw new UsernameNotFoundException(MessageFormat.format("User {0} does not exist", username));
@@ -82,6 +87,10 @@ public class TasksService {
         if(!project.isPresent()) {
             throw new InstanceNotFoundException(projectId, "Project", 
                     MessageFormat.format("Project {0} does not exist", projectId));
+        }
+        // Comprobar que solo el administrador pueda modificar la tarea
+        if (!project.get().getAdmin().getUsername().equals(adminUsername)) {
+            throw new PermissionException();
         }
         Optional<Task> task = tasksRepository.findById(id);
         if(!task.isPresent()) {
@@ -115,11 +124,15 @@ public class TasksService {
     }    
 
     @Transactional
-    public Task changeResolution(Long id, TaskResolution resolution) 
-            throws InstanceNotFoundException, InalidStateException {
+    public Task changeResolution(String username, Long id, TaskResolution resolution)
+            throws InstanceNotFoundException, InalidStateException, PermissionException {
         Optional<Task> optTask = tasksRepository.findById(id);
         if(!optTask.isPresent()) {
             throw new InstanceNotFoundException(id, "Task" , MessageFormat.format("Task {0} does not exist", id));
+        }
+        // Comprobar que el usuario es el dueño de la tarea
+        if (!optTask.get().getOwner().getUsername().equals(username)) {
+            throw new PermissionException();
         }
         Task task = optTask.get();
         if(task.getState().equals(TaskState.CLOSED)) {
@@ -130,11 +143,15 @@ public class TasksService {
     }
     
     @Transactional
-    public Task changeProgress(Long id, byte progress) 
-            throws InstanceNotFoundException, InalidStateException {
+    public Task changeProgress(String username, Long id, byte progress)
+            throws InstanceNotFoundException, InalidStateException, PermissionException {
         Optional<Task> optTask = tasksRepository.findById(id);
         if(!optTask.isPresent()) {
             throw new InstanceNotFoundException(id, "Task" , MessageFormat.format("Task {0} does not exist", id));
+        }
+        // Solo el dueño de la tarea puede cambiar el progreso
+        if (!optTask.get().getOwner().getUsername().equals(username)) {
+            throw new PermissionException();
         }
         Task task = optTask.get();
         if(task.getState().equals(TaskState.CLOSED)) {
@@ -148,11 +165,15 @@ public class TasksService {
     }
     
     @Transactional
-    public Task changeState(Long id, TaskState state)  throws InstanceNotFoundException {
+    public Task changeState(String username, Long id, TaskState state) throws InstanceNotFoundException, PermissionException {
         
         Optional<Task> optTask = tasksRepository.findById(id);
         if(!optTask.isPresent()) {
             throw new InstanceNotFoundException(id, "Task" , MessageFormat.format("Task {0} does not exist", id));
+        }
+        // Comprobar que solo el administrador del proyecto puede cambiar el estado
+        if (!optTask.get().getProject().getAdmin().getUsername().equals(username)) {
+            throw new PermissionException();
         }
         Task task = optTask.get();
         task.setState(state);
@@ -193,10 +214,14 @@ public class TasksService {
     }
 
     @Transactional()
-    public void removeById(Long id) throws InstanceNotFoundException {
+    public void removeById(String username, Long id) throws InstanceNotFoundException, PermissionException {
         Optional<Task> optTask = tasksRepository.findById(id);
         if(!optTask.isPresent()) {
             throw new InstanceNotFoundException(id, "Task" , MessageFormat.format("Task {0} does not exist", id));
+        }
+        // Solo el administrador puede borrar la tarea
+        if (!optTask.get().getProject().getAdmin().getUsername().equals(username)) {
+            throw new PermissionException();
         }
         tasksRepository.delete(optTask.get());
     }
