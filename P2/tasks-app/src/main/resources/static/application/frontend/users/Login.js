@@ -27,20 +27,24 @@ var Login = (props) => {
     };
     const handleSSO = async () => {
 
-        // FIXME.
         // Set the application URI the authorization server must redirect to after the user authenticates in the
         // authorization server authentication form.
-        const redirectUri = '';
+        const redirectUri = 'http://127.0.0.1:8888/tasks-service/dashboard/loginOAuth';
         const codeVerifier = pkceUtils.generateRandomString();
         const codeChallenge = await pkceUtils.getChallenge(codeVerifier);
 
-        // FIXME.
         // Store codeVerifier in sessionStorage.
+        sessionStorage.setItem('codeVerifier', codeVerifier);
 
-        // FIXME
         // Make the browser to go to the authorization server authentication form.
         // Remember to add all necessary parameters in the URL.
-        window.location.replace('');
+        const authUrl = new URL('http://127.0.0.1:7777/oauth2/authorize');
+        authUrl.searchParams.append('response_type', 'code');
+        authUrl.searchParams.append('code_challenge', codeChallenge);
+        authUrl.searchParams.append('code_challenge_method', 'S256');
+        authUrl.searchParams.append('client_id', 'tasks_app');
+        authUrl.searchParams.append('redirect_uri', redirectUri);
+        window.location.replace(authUrl.toString());
 
     };
     return (
