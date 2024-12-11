@@ -91,7 +91,7 @@ public class ProjectController {
     @RequestMapping(value = "/projects/{id}", method = RequestMethod.PUT)
     public ResponseEntity<?> doUpdateProject(Principal principal, @PathVariable("id") Long id, @RequestBody ProjectDto project)
             throws InstanceNotFoundException, DuplicatedResourceException, PermissionException {
-        Project updatedProject = projectService.update(id, principal.getName(), project.getName(), project.getDescription());
+        Project updatedProject = projectService.update(principal.getName(), id, project.getName(), project.getDescription());
         return ResponseEntity.ok(updatedProject);
     }
 

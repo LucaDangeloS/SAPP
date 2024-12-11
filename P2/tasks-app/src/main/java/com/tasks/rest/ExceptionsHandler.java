@@ -46,11 +46,11 @@ public class ExceptionsHandler {
     }
 
     @ExceptionHandler(PermissionException.class)
-    public final ResponseEntity<ErrorDetailsResponse> handleInstancePermissionException(
+    public final ResponseEntity<ErrorDetailsResponse> handlePermissionException(
             PermissionException ex, WebRequest request) {
         logger.warn(ex.getMessage(), ex);
         ErrorDetailsResponse errorDetails = new ErrorDetailsResponse(System.currentTimeMillis(), "Not allowed",
-                ex.getMessage(), null, request.getContextPath(), 403);
+        ex.getMessage(), null, request.getContextPath(), 403);
         return new ResponseEntity<>(errorDetails, HttpStatus.FORBIDDEN);
     }
 }

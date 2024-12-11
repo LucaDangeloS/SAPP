@@ -46,15 +46,15 @@ public class ProjectService {
     }
 
     @Transactional
-    public Project update(Long projectId, String username, String name, String description)
+    public Project update(String callerUsername, Long projectId, String name, String description)
             throws DuplicatedResourceException, InstanceNotFoundException, PermissionException {
         Optional<Project> project = projectsRepository.findById(projectId);
         if(!project.isPresent()) {
             throw new InstanceNotFoundException(projectId, "Project",
                     MessageFormat.format("Project {0} does not exist", projectId));
         }
-        // Comprobar que el usuario es el admin del proyecto
-        if (!project.get().getAdmin().getUsername().equals(username)) {
+        // Comprobamos que el usuario que intenta actualizar el proyecto es su responsable.
+        if (!project.get().getAdmin().getUsername().equals(callerUsername)) {
             throw new PermissionException();
         }
         Project anotherProject = projectsRepository.findByName(name);
@@ -69,13 +69,13 @@ public class ProjectService {
     }
 
     @Transactional()
-    public void removeById(String username, Long id) throws InstanceNotFoundException, PermissionException {
+    public void removeById(String callerUsername, Long id) throws InstanceNotFoundException, PermissionException {
         Optional<Project> project = projectsRepository.findById(id);
         if(!project.isPresent()) {
             throw new InstanceNotFoundException(id, "Project" , MessageFormat.format("Project {0} does not exist", id));
         }
-        // Mirar que el usuario sea el admin del proyecto
-        if (!project.get().getAdmin().getUsername().equals(username)) {
+        // Comprobamos que el usuario que intenta eliminar el proyecto es su responsable.
+        if (!project.get().getAdmin().getUsername().equals(callerUsername)) {
             throw new PermissionException();
         }
         projectsRepository.delete(project.get());
